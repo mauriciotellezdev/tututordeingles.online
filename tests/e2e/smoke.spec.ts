@@ -1,8 +1,20 @@
 import { expect, test } from "@playwright/test";
 
-test("home page renders the kids and pricing sections", async ({ page }) => {
+test("home page renders the flyer theme, kids, and pricing sections without tutor photos", async ({
+  page,
+}) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("inglés");
+  await expect(
+    page.getByRole("heading", { name: "Adolescentes" })
+  ).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Niños y Padres de Familia" })
+  ).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Universitarios y Profesionistas" })
+  ).toBeVisible();
+  await expect(page.locator('img[src*="tutor-avatar"]')).toHaveCount(0);
   await expect(page.locator("#ninos")).toBeVisible();
   await expect(page.locator("#precios")).toBeVisible();
 });

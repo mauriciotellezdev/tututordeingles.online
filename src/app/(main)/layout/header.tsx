@@ -26,34 +26,38 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed top-0 right-0 left-0 z-50 transition-all duration-500 ${
+      className={`fixed top-0 right-0 left-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "border-b border-white/[0.07] bg-[#0f1729]/90 backdrop-blur-md"
-          : "bg-transparent"
+          ? "border-b border-white/15 bg-[#0B2866]/95 shadow-lg shadow-[#0B2866]/15 backdrop-blur-md"
+          : "border-b border-white/10 bg-[#0B2866]/95 backdrop-blur-md"
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         {/* Logo */}
         <Link
           href="/"
-          className="group flex items-center gap-2"
+          className="group flex items-center gap-2.5"
           style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
-          <span className="text-lg font-bold tracking-tight text-white transition-colors group-hover:text-white/80">
-            Tu Tutor <span className="font-light text-blue-400">de Inglés</span>
+          <span className="inline-flex size-8 items-center justify-center rounded-lg bg-[#D61F2C] text-sm font-black text-white shadow-sm">
+            T
+          </span>
+          <span className="text-lg font-extrabold tracking-tight text-white transition-colors group-hover:text-yellow-300">
+            Tu Tutor{" "}
+            <span className="font-semibold text-yellow-300">de Inglés</span>
           </span>
         </Link>
 
         {/* Desktop nav */}
         <nav
-          className="hidden items-center gap-8 md:flex"
+          className="hidden items-center gap-7 md:flex"
           style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-white/45 transition-colors duration-200 hover:text-white"
+              className="text-sm font-semibold text-blue-100/85 transition-colors duration-200 hover:text-yellow-300"
             >
               {link.label}
             </Link>
@@ -72,7 +76,7 @@ export default function Header() {
           >
             <Button
               size="sm"
-              className="flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 transition-all duration-300 hover:scale-[1.02] hover:bg-emerald-400"
+              className="flex items-center gap-2 rounded-full bg-[#16A34A] px-5 py-2 text-sm font-bold text-white shadow-md shadow-black/20 transition-all duration-200 hover:scale-[1.03] hover:bg-[#15803D]"
             >
               <MessageCircle className="size-4" />
               WhatsApp
@@ -87,13 +91,13 @@ export default function Header() {
           aria-label="Abrir menú"
         >
           <span
-            className={`block h-px w-5 bg-white/60 transition-all duration-300 ${menuOpen ? "translate-y-[7px] rotate-45" : ""}`}
+            className={`block h-0.5 w-5 bg-white transition-all duration-300 ${menuOpen ? "translate-y-[8px] rotate-45" : ""}`}
           />
           <span
-            className={`block h-px w-5 bg-white/60 transition-all duration-300 ${menuOpen ? "opacity-0" : ""}`}
+            className={`block h-0.5 w-5 bg-white transition-all duration-300 ${menuOpen ? "opacity-0" : ""}`}
           />
           <span
-            className={`block h-px w-5 bg-white/60 transition-all duration-300 ${menuOpen ? "-translate-y-[7px] -rotate-45" : ""}`}
+            className={`block h-0.5 w-5 bg-white transition-all duration-300 ${menuOpen ? "-translate-y-[8px] -rotate-45" : ""}`}
           />
         </button>
       </div>
@@ -101,11 +105,11 @@ export default function Header() {
       {/* Mobile menu */}
       <div
         className={`overflow-hidden transition-all duration-300 md:hidden ${
-          menuOpen ? "max-h-64 border-b border-white/[0.07]" : "max-h-0"
-        } bg-[#0f1729]/95 backdrop-blur-md`}
+          menuOpen ? "max-h-72 border-b border-white/15" : "max-h-0"
+        } bg-[#0B2866]`}
       >
         <nav
-          className="flex flex-col gap-5 px-6 py-6"
+          className="flex flex-col gap-4 px-6 py-5"
           style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
           {navLinks.map((link) => (
@@ -113,12 +117,12 @@ export default function Header() {
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className="text-sm font-medium text-white/50 transition-colors duration-200 hover:text-white"
+              className="text-sm font-semibold text-blue-100/90 transition-colors duration-200 hover:text-yellow-300"
             >
               {link.label}
             </Link>
           ))}
-          <div className="flex flex-col gap-3 border-t border-white/[0.07] pt-2">
+          <div className="flex flex-col gap-3 border-t border-white/15 pt-3">
             <a
               href={whatsappHref("Hola, me interesan las clases de inglés.")}
               target="_blank"
@@ -127,7 +131,7 @@ export default function Header() {
             >
               <Button
                 size="sm"
-                className="flex w-fit items-center gap-2 rounded-full bg-emerald-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 hover:bg-emerald-400"
+                className="flex w-fit items-center gap-2 rounded-full bg-[#16A34A] px-5 py-2 text-sm font-bold text-white shadow-md hover:bg-[#15803D]"
               >
                 <MessageCircle className="size-4" />
                 WhatsApp

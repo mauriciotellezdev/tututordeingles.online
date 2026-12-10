@@ -12,7 +12,7 @@ const plans = [
     features: [
       "Clase 1 a 1 por WhatsApp",
       "Material adaptado a tu nivel",
-      "Niños y adultos",
+      "Niños, adolescentes y adultos",
     ],
     highlight: false,
   },
@@ -32,25 +32,32 @@ const plans = [
 
 export default function Pricing() {
   return (
-    <section className="bg-[#0d1425] px-6 py-28" id="precios">
+    <section
+      className="border-t border-slate-200/80 bg-[#F0F5FC] px-6 py-24"
+      id="precios"
+    >
       <div className="mx-auto max-w-5xl">
-        <div className="mb-16 text-center">
+        <div className="mb-14 text-center">
           <p
-            className="mb-4 text-[11px] font-medium tracking-[0.3em] text-blue-400 uppercase"
+            className="mb-3 text-xs font-extrabold tracking-[0.22em] text-[#D61F2C] uppercase"
             style={font}
           >
-            Precios
+            Precios claros
           </p>
           <h2
-            className="text-3xl font-bold text-white md:text-4xl"
+            className="text-3xl font-black text-[#0B2866] md:text-4xl"
             style={font}
           >
-            $50 MXN por hora.
+            Solo{" "}
+            <span className="inline-block rounded-xl bg-[#D61F2C] px-3 py-0.5 text-[#FACC15]">
+              $50 pesos
+            </span>{" "}
+            por hora.
             <br />
-            <span className="text-blue-400">Siempre.</span>
+            <span>Siempre.</span>
           </h2>
           <p
-            className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-white/40"
+            className="mx-auto mt-4 max-w-md text-sm leading-relaxed font-medium text-slate-600"
             style={font}
           >
             Sin inscripción, sin mensualidad y sin letras chiquitas. Compras 1
@@ -58,50 +65,73 @@ export default function Pricing() {
           </p>
         </div>
 
-        <div className="grid gap-5 md:grid-cols-2">
-          {plans.map((plan) => (
+        <div className="grid gap-6 md:grid-cols-2">
+          {plans.map((p) => (
             <div
-              key={plan.name}
-              className={`relative rounded-2xl border p-7 transition-all duration-300 hover:-translate-y-1 ${
-                plan.highlight
-                  ? "border-emerald-400/30 bg-emerald-500/[0.07]"
-                  : "border-white/10 bg-white/[0.02]"
+              key={p.name}
+              className={`relative rounded-3xl border-2 p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lg ${
+                p.highlight
+                  ? "border-[#0B2866] bg-[#0B2866] text-white"
+                  : "border-slate-200 bg-white text-[#0B2866]"
               }`}
             >
-              {plan.highlight && (
+              {p.highlight && (
                 <span
-                  className="absolute -top-3 left-7 rounded-full bg-emerald-500 px-3 py-1 text-[10px] font-bold tracking-wider text-white uppercase"
+                  className="absolute -top-3.5 right-6 rounded-full bg-[#FACC15] px-4 py-1 text-xs font-black tracking-wider text-[#0B2866] uppercase shadow-sm"
                   style={font}
                 >
-                  Más popular
+                  Más elegido
                 </span>
               )}
-              <p className="text-sm font-semibold text-white/70" style={font}>
-                {plan.name}
-              </p>
-              <p className="mt-3 flex items-baseline gap-2" style={font}>
-                <span className="text-4xl font-bold text-white">
-                  {plan.price}
-                </span>
-                <span className="text-xs font-medium text-white/40">
-                  {plan.unit}
-                </span>
-              </p>
               <p
-                className="mt-2 text-sm leading-relaxed text-white/45"
+                className={`text-xs font-extrabold tracking-[0.2em] uppercase ${
+                  p.highlight ? "text-[#FACC15]" : "text-[#D61F2C]"
+                }`}
                 style={font}
               >
-                {plan.blurb}
+                {p.name}
+              </p>
+              <div className="mt-4 flex items-baseline gap-2" style={font}>
+                <span
+                  className={`text-5xl font-black ${
+                    p.highlight ? "text-[#FACC15]" : "text-[#0B2866]"
+                  }`}
+                >
+                  {p.price}
+                </span>
+                <span
+                  className={`text-sm font-semibold ${
+                    p.highlight ? "text-blue-100/80" : "text-slate-500"
+                  }`}
+                >
+                  {p.unit}
+                </span>
+              </div>
+              <p
+                className={`mt-3 text-sm ${
+                  p.highlight ? "text-blue-100/85" : "text-slate-600"
+                }`}
+                style={font}
+              >
+                {p.blurb}
               </p>
               <ul className="mt-6 space-y-3">
-                {plan.features.map((f) => (
+                {p.features.map((f) => (
                   <li
                     key={f}
-                    className="flex items-center gap-3 text-sm text-white/60"
+                    className={`flex items-center gap-3 text-sm font-medium ${
+                      p.highlight ? "text-white" : "text-slate-700"
+                    }`}
                     style={font}
                   >
-                    <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-emerald-500/15">
-                      <Check className="size-3 text-emerald-400" />
+                    <span
+                      className={`flex size-5 shrink-0 items-center justify-center rounded-full ${
+                        p.highlight
+                          ? "bg-[#16A34A] text-white"
+                          : "bg-[#16A34A]/15 text-[#16A34A]"
+                      }`}
+                    >
+                      <Check className="size-3 stroke-[3]" />
                     </span>
                     {f}
                   </li>
@@ -112,17 +142,17 @@ export default function Pricing() {
         </div>
 
         <div
-          className="mx-auto mt-8 flex max-w-3xl flex-col items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-6 sm:flex-row sm:items-center"
+          className="mx-auto mt-8 flex max-w-3xl flex-col items-start gap-4 rounded-2xl border-2 border-[#0B2866]/15 bg-white p-6 shadow-sm sm:flex-row sm:items-center"
           style={font}
         >
-          <span className="flex size-11 shrink-0 items-center justify-center rounded-xl border border-amber-400/20 bg-amber-400/10">
-            <Banknote className="size-5 text-amber-300" />
+          <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#D61F2C]/10">
+            <Banknote className="size-6 text-[#D61F2C]" />
           </span>
           <div className="flex-1">
-            <p className="text-sm font-semibold text-white">
+            <p className="text-sm font-extrabold text-[#0B2866]">
               Pagas por OXXO o transferencia bancaria
             </p>
-            <p className="mt-1 text-xs leading-relaxed text-white/45">
+            <p className="mt-1 text-xs leading-relaxed text-slate-600">
               No hay pagos en línea en el sitio. Acordamos todo por WhatsApp y
               pagas antes de tu primera clase.
             </p>
@@ -133,7 +163,7 @@ export default function Pricing() {
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-emerald-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 transition-all hover:scale-[1.02] hover:bg-emerald-400"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#16A34A] px-6 py-3 text-sm font-extrabold text-white shadow-md transition-all hover:scale-[1.03] hover:bg-[#15803D]"
           >
             <MessageCircle className="size-4" />
             Preguntar

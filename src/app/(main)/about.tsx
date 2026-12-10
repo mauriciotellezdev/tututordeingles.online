@@ -1,85 +1,74 @@
 "use client";
 
 import { Button } from "@/shared/ui/button";
-import Image from "next/image";
-import { ChevronRight, MessageCircle } from "lucide-react";
+import { Check, ChevronRight, MessageCircle } from "lucide-react";
 import { whatsappHref } from "@/shared/seo/business";
 
 const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
 
-const credentials = [
-  { icon: "🇺🇸", text: "Instructor estadounidense, inglés nativo" },
-  { icon: "🎯", text: "Clases 1 a 1, niños y adultos" },
-  { icon: "💬", text: "Por WhatsApp, desde donde estés" },
+const highlights = [
+  "Instructor estadounidense, inglés nativo",
+  "Clases 1 a 1 para niños, adolescentes y adultos",
+  "Sin libros aburridos ni exámenes de admisión",
+  "Todo por WhatsApp, en el horario que acordemos",
 ];
 
 export default function AboutTutor() {
   return (
     <section
-      className="border-t border-white/[0.05] bg-[#0f1729] px-6 py-28"
+      className="border-t border-slate-200/80 bg-white px-6 py-24"
       id="nosotros"
     >
-      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-16 md:grid-cols-2">
-        {/* Left — photo */}
-        <div className="relative flex justify-center">
-          <div className="relative w-[300px] md:w-[360px]">
-            <div className="absolute inset-0 scale-110 rounded-2xl bg-blue-500/10 blur-3xl" />
-            <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-2xl border border-white/[0.08] bg-[#1a2a50]">
-              <Image
-                src="/tutor-avatar.png"
-                alt="Instructor de inglés"
-                fill
-                className="object-cover"
-              />
-            </div>
-          </div>
-        </div>
-
-        {/* Right — copy */}
-        <div>
+      <div className="mx-auto max-w-4xl rounded-3xl border-2 border-[#0B2866]/15 bg-gradient-to-br from-[#F8FAFF] to-white p-8 shadow-lg shadow-[#0B2866]/5 md:p-12">
+        <div className="text-center">
           <p
-            className="mb-5 text-[11px] font-medium tracking-[0.3em] text-blue-400 uppercase"
+            className="mb-3 text-xs font-extrabold tracking-[0.22em] text-[#D61F2C] uppercase"
             style={font}
           >
-            Clases 1 a 1
+            Cómo enseñamos
           </p>
           <h2
-            className="mb-5 text-3xl leading-tight font-bold text-white md:text-4xl"
+            className="mb-5 text-3xl leading-tight font-black text-[#0B2866] md:text-4xl"
             style={font}
           >
-            Un tutor para ti,
+            Un instructor real,
             <br />
-            <span className="text-blue-400">no un salón de clases.</span>
+            <span className="text-[#D61F2C]">no un salón de clases.</span>
           </h2>
           <p
-            className="mb-5 text-sm leading-relaxed text-white/50"
+            className="mx-auto mb-4 max-w-2xl text-sm leading-relaxed font-medium text-slate-600 sm:text-base"
             style={font}
           >
-            Clases de inglés individuales por WhatsApp, para niños y adultos.
-            Nada de exámenes ni libros de texto: conversamos, leemos, jugamos y
-            practicamos justo lo que necesitas.
+            Clases de inglés individuales por WhatsApp para niños, jóvenes y
+            adultos. Nada de exámenes ni teoría interminable: conversamos,
+            leemos, jugamos y practicamos justo lo que necesitas.
           </p>
           <p
-            className="mb-8 text-sm leading-relaxed text-white/50"
+            className="mx-auto mb-8 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base"
             style={font}
           >
-            Un instructor estadounidense adapta cada clase a tu edad y tu nivel,
-            para que pierdas el miedo a hablar en un ambiente relajado.
+            Un instructor estadounidense adapta cada sesión a tu edad y tu
+            nivel, para que pierdas el miedo a hablar en un ambiente cómodo y
+            práctico.
           </p>
+        </div>
 
-          <ul className="mb-10 space-y-3">
-            {credentials.map((c, i) => (
-              <li
-                key={i}
-                className="flex items-center gap-3 text-sm text-white/60"
-                style={font}
-              >
-                <span className="text-base">{c.icon}</span>
-                {c.text}
-              </li>
-            ))}
-          </ul>
+        <ul className="mx-auto mb-9 grid max-w-2xl gap-3 sm:grid-cols-2">
+          {highlights.map((item) => (
+            <li
+              key={item}
+              className="flex items-center gap-3 rounded-xl border border-[#0B2866]/10 bg-white px-4 py-3 text-sm font-bold text-[#0B2866] shadow-xs"
+              style={font}
+            >
+              <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-[#16A34A] text-white">
+                <Check className="size-3 stroke-[3]" />
+              </span>
+              {item}
+            </li>
+          ))}
+        </ul>
 
+        <div className="flex justify-center">
           <a
             href={whatsappHref("Hola, quiero agendar una clase de inglés.")}
             target="_blank"
@@ -87,7 +76,7 @@ export default function AboutTutor() {
           >
             <Button
               size="lg"
-              className="flex items-center gap-2 rounded-full bg-emerald-500 px-7 py-6 text-sm font-semibold tracking-wide text-white shadow-lg shadow-emerald-500/25 transition-all duration-300 hover:scale-[1.02] hover:bg-emerald-400"
+              className="flex items-center gap-2 rounded-full bg-[#16A34A] px-8 py-6 text-sm font-extrabold tracking-wide text-white shadow-lg shadow-[#16A34A]/25 transition-all duration-200 hover:scale-[1.03] hover:bg-[#15803D]"
               style={font}
             >
               <MessageCircle className="size-4" />

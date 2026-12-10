@@ -37,28 +37,28 @@ const links = {
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/[0.06] bg-[#0a1120] px-6 pt-16 pb-10">
+    <footer className="border-t-4 border-[#D61F2C] bg-[#0B2866] px-6 pt-16 pb-10 text-white">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-14 grid grid-cols-2 gap-10 md:grid-cols-4">
+        <div className="mb-14 grid grid-cols-2 gap-10 md:grid-cols-5">
           {/* Brand */}
           <div className="col-span-2 md:col-span-1">
             <Link
               href="/"
               style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
-              className="text-lg font-bold tracking-tight text-white"
+              className="text-lg font-extrabold tracking-tight text-white"
             >
               Tu Tutor{" "}
-              <span className="font-light text-blue-400">de Inglés</span>
+              <span className="font-semibold text-yellow-300">de Inglés</span>
             </Link>
             <p
-              className="mt-4 max-w-[200px] text-xs leading-relaxed text-white/25"
+              className="mt-4 max-w-[210px] text-xs leading-relaxed text-blue-100/75"
               style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
             >
-              Clases de inglés 1 a 1 por WhatsApp. Niños y adultos, $50 MXN por
-              hora.
+              Clases de inglés 1 a 1 por WhatsApp. Niños, jóvenes y adultos, $50
+              MXN por hora.
             </p>
             <p
-              className="mt-3 text-[11px] font-medium text-white/30"
+              className="mt-3 text-[11px] font-semibold text-yellow-300/90"
               style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
             >
               Tehuacán, Puebla · México
@@ -68,12 +68,12 @@ export default function Footer() {
           {Object.entries(links).map(([section, items]) => (
             <div key={section}>
               <p
-                className="mb-5 text-[9px] font-semibold tracking-[0.25em] text-white/20 uppercase"
+                className="mb-4 text-[10px] font-bold tracking-[0.22em] text-yellow-300 uppercase"
                 style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
               >
                 {section.charAt(0).toUpperCase() + section.slice(1)}
               </p>
-              <ul className="space-y-3">
+              <ul className="space-y-2.5">
                 {items.map((l) => (
                   <li key={l.href}>
                     {l.href.startsWith("http") ? (
@@ -81,7 +81,7 @@ export default function Footer() {
                         href={l.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-xs font-medium text-white/30 transition-colors duration-200 hover:text-white"
+                        className="text-xs font-medium text-blue-100/80 transition-colors duration-200 hover:text-white"
                         style={{
                           fontFamily: "'Plus Jakarta Sans', sans-serif",
                         }}
@@ -91,7 +91,7 @@ export default function Footer() {
                     ) : (
                       <Link
                         href={l.href}
-                        className="text-xs font-medium text-white/30 transition-colors duration-200 hover:text-white"
+                        className="text-xs font-medium text-blue-100/80 transition-colors duration-200 hover:text-white"
                         style={{
                           fontFamily: "'Plus Jakarta Sans', sans-serif",
                         }}
@@ -106,18 +106,18 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="flex flex-col items-center justify-between gap-3 border-t border-white/[0.06] pt-8 sm:flex-row">
+        <div className="flex flex-col items-center justify-between gap-3 border-t border-white/15 pt-8 sm:flex-row">
           <p
-            className="text-[10px] text-white/15"
+            className="text-[11px] text-blue-100/70"
             style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
             © {currentYear} Tu Tutor de Inglés — Todos los derechos reservados.
           </p>
           <p
-            className="text-[10px] text-white/15"
+            className="text-[11px] font-medium text-blue-100/70"
             style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
-            Clases por WhatsApp · Pago en OXXO o transferencia
+            Sesiones por WhatsApp · Pago en OXXO o transferencia
           </p>
         </div>
       </div>
