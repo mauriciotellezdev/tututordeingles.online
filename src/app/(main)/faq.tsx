@@ -1,7 +1,6 @@
-import { MessageCircle } from "lucide-react";
-import { whatsappHref } from "@/shared/seo/business";
-
-const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
+import { Plus } from "lucide-react";
+import { SectionHeading } from "./ui/section-heading";
+import { WhatsAppButton } from "./ui/whatsapp-button";
 
 const faqs = [
   {
@@ -36,62 +35,31 @@ const faqs = [
 
 export default function Faq() {
   return (
-    <section
-      className="border-t border-slate-200/70 bg-white px-6 py-24"
-      id="preguntas"
-    >
-      <div className="mx-auto max-w-3xl">
-        <div className="mb-12 text-center">
-          <p
-            className="mb-3 text-xs font-semibold tracking-[0.2em] text-[#C81D25] uppercase"
-            style={font}
-          >
-            Preguntas frecuentes
-          </p>
-          <h2
-            className="text-3xl font-extrabold tracking-tight text-[#0E295C] md:text-4xl"
-            style={font}
-          >
-            Lo que quieres saber
-          </h2>
-        </div>
-
-        <div className="space-y-3">
+    <section id="preguntas" className="bg-sky px-4 py-20 sm:py-24">
+      <div className="mx-auto flex max-w-3xl flex-col gap-12">
+        <SectionHeading eyebrow="Preguntas frecuentes" title="Lo que quieres saber" />
+        <div className="flex flex-col gap-3">
           {faqs.map((f) => (
             <details
               key={f.q}
-              className="group rounded-2xl border border-slate-200/90 bg-[#F8FAFC] p-5 transition-colors open:border-[#0E295C]/25 open:bg-white"
+              className="group rounded-2xl border-4 border-navy bg-card open:shadow-[5px_5px_0_0_var(--navy)]"
             >
-              <summary
-                className="flex cursor-pointer list-none items-center justify-between text-sm font-bold text-[#0E295C]"
-                style={font}
-              >
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-6 py-4 font-heading text-2xl font-bold text-navy [&::-webkit-details-marker]:hidden">
                 {f.q}
-                <span className="ml-4 text-lg font-medium text-[#C81D25] transition-transform duration-200 group-open:rotate-45">
-                  +
+                <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-flag text-primary-foreground transition-transform duration-200 group-open:rotate-45">
+                  <Plus className="size-5 stroke-[3]" aria-hidden="true" />
                 </span>
               </summary>
-              <p
-                className="mt-3 text-sm leading-relaxed text-slate-600"
-                style={font}
-              >
+              <p className="px-6 pb-5 text-base leading-relaxed text-navy/80">
                 {f.a}
               </p>
             </details>
           ))}
         </div>
-
-        <div className="mt-12 text-center">
-          <a
-            href={whatsappHref("Hola, tengo una pregunta sobre las clases.")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-[#16A34A] px-8 py-4 text-sm font-semibold text-white shadow-md shadow-emerald-600/20 transition-colors hover:bg-[#15803D]"
-            style={font}
-          >
-            <MessageCircle className="size-4" />
+        <div className="flex justify-center">
+          <WhatsAppButton message="Hola, tengo una pregunta sobre las clases.">
             Preguntar por WhatsApp
-          </a>
+          </WhatsAppButton>
         </div>
       </div>
     </section>

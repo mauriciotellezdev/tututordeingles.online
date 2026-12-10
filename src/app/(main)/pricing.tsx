@@ -1,7 +1,7 @@
-import { Check, MessageCircle, Banknote, ArrowRight } from "lucide-react";
-import { whatsappHref } from "@/shared/seo/business";
-
-const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
+import { Check, Banknote } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { SectionHeading } from "./ui/section-heading";
+import { WhatsAppButton } from "./ui/whatsapp-button";
 
 const plans = [
   {
@@ -32,137 +32,92 @@ const plans = [
 
 export default function Pricing() {
   return (
-    <section
-      className="border-t border-slate-200/70 bg-white px-6 py-24"
-      id="precios"
-    >
-      <div className="mx-auto max-w-5xl">
-        <div className="mb-14 text-center">
-          <p
-            className="mb-3 text-xs font-semibold tracking-[0.2em] text-[#C81D25] uppercase"
-            style={font}
-          >
-            Precios
-          </p>
-          <h2
-            className="text-3xl font-extrabold tracking-tight text-[#0E295C] md:text-4xl"
-            style={font}
-          >
-            <span className="text-[#C81D25]">$50 MXN</span> por hora. Siempre.
-          </h2>
-          <p
-            className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-slate-600"
-            style={font}
-          >
-            Sin inscripción, sin mensualidad y sin letras chiquitas. Compras 1
-            clase o un paquete de 10.
-          </p>
-        </div>
+    <section id="precios" className="bg-sky px-4 py-20 sm:py-24">
+      <div className="mx-auto flex max-w-5xl flex-col gap-14">
+        <SectionHeading
+          eyebrow="Precios"
+          title={
+            <>
+              <span className="text-flag">$50 MXN</span> por hora. Siempre.
+            </>
+          }
+          description="Sin inscripción, sin mensualidad y sin letras chiquitas. Compras 1 clase o un paquete de 10."
+        />
 
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-8 md:grid-cols-2">
           {plans.map((p) => (
-            <div
+            <article
               key={p.name}
-              className={`relative rounded-3xl border p-8 transition-all duration-200 hover:-translate-y-0.5 ${
+              className={cn(
+                "relative flex flex-col gap-5 rounded-3xl border-4 border-navy p-8 shadow-[8px_8px_0_0_var(--navy)]",
                 p.highlight
-                  ? "border-[#0E295C] bg-[#0E295C] text-white shadow-xl shadow-[#0E295C]/15"
-                  : "border-slate-200/90 bg-[#F8FAFC] text-[#0E295C] shadow-xs"
-              }`}
+                  ? "bg-navy text-primary-foreground shadow-[8px_8px_0_0_var(--flag)]"
+                  : "bg-card text-navy"
+              )}
             >
-              {p.highlight && (
-                <span
-                  className="absolute -top-3 right-6 rounded-full bg-[#C81D25] px-3.5 py-1 text-[11px] font-bold tracking-wider text-white uppercase shadow-xs"
-                  style={font}
-                >
+              {p.highlight ? (
+                <span className="absolute -top-5 right-6 rotate-3 rounded-lg border-4 border-card bg-flag px-4 py-1 font-heading text-xl font-black text-primary-foreground uppercase italic">
                   Más elegido
                 </span>
-              )}
-              <p
-                className={`text-xs font-bold tracking-[0.18em] uppercase ${
-                  p.highlight ? "text-blue-200" : "text-slate-500"
-                }`}
-                style={font}
-              >
+              ) : null}
+              <h3 className="font-heading text-2xl font-extrabold uppercase">
                 {p.name}
-              </p>
-              <div className="mt-4 flex items-baseline gap-2" style={font}>
+              </h3>
+              <p className="flex items-baseline gap-3 font-heading">
                 <span
-                  className={`text-5xl font-extrabold tracking-tight ${
-                    p.highlight ? "text-white" : "text-[#0E295C]"
-                  }`}
+                  className={cn(
+                    "text-8xl leading-none font-black",
+                    p.highlight ? "text-sun" : "text-navy"
+                  )}
                 >
                   {p.price}
                 </span>
-                <span
-                  className={`text-sm font-medium ${
-                    p.highlight ? "text-blue-200" : "text-slate-500"
-                  }`}
-                >
-                  {p.unit}
-                </span>
-              </div>
-              <p
-                className={`mt-3 text-sm ${
-                  p.highlight ? "text-blue-100/85" : "text-slate-600"
-                }`}
-                style={font}
-              >
-                {p.blurb}
+                <span className="text-xl font-bold opacity-80">{p.unit}</span>
               </p>
-              <ul className="mt-6 space-y-3">
+              <p className="text-base leading-relaxed opacity-85">{p.blurb}</p>
+              <ul className="flex flex-col gap-3">
                 {p.features.map((f) => (
                   <li
                     key={f}
-                    className={`flex items-center gap-3 text-sm ${
-                      p.highlight ? "text-white/95" : "text-slate-700"
-                    }`}
-                    style={font}
+                    className="flex items-center gap-3 text-base font-semibold"
                   >
                     <span
-                      className={`flex size-5 shrink-0 items-center justify-center rounded-full ${
+                      className={cn(
+                        "flex size-6 shrink-0 items-center justify-center rounded-full",
                         p.highlight
-                          ? "bg-white/15 text-emerald-300"
-                          : "bg-emerald-100 text-[#16A34A]"
-                      }`}
+                          ? "bg-sun text-navy"
+                          : "bg-navy text-primary-foreground"
+                      )}
                     >
-                      <Check className="size-3 stroke-[2.75]" />
+                      <Check className="size-4 stroke-[3.5]" aria-hidden="true" />
                     </span>
                     {f}
                   </li>
                 ))}
               </ul>
-            </div>
+            </article>
           ))}
         </div>
 
-        <div
-          className="mx-auto mt-8 flex max-w-3xl flex-col items-start gap-4 rounded-2xl border border-slate-200/90 bg-[#F8FAFC] p-6 sm:flex-row sm:items-center"
-          style={font}
-        >
-          <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
-            <Banknote className="size-5" />
+        <div className="flex flex-col gap-5 rounded-2xl border-2 border-dashed border-navy/40 bg-card p-6 sm:flex-row sm:items-center">
+          <span className="flex size-14 shrink-0 items-center justify-center rounded-full bg-sun text-navy">
+            <Banknote className="size-7" aria-hidden="true" />
           </span>
-          <div className="flex-1">
-            <p className="text-sm font-bold text-[#0E295C]">
-              Pagas por OXXO o transferencia bancaria
+          <div className="flex flex-1 flex-col gap-1">
+            <p className="font-heading text-2xl font-extrabold text-navy uppercase">
+              Pagas por OXXO o transferencia
             </p>
-            <p className="mt-1 text-xs leading-relaxed text-slate-600">
+            <p className="text-base leading-relaxed text-navy/75">
               No hay pagos en línea en el sitio. Acordamos todo por WhatsApp y
               pagas antes de tu primera clase.
             </p>
           </div>
-          <a
-            href={whatsappHref(
-              "Hola, quiero saber más sobre las clases y precios."
-            )}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#16A34A] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#15803D]"
+          <WhatsAppButton
+            message="Hola, quiero saber más sobre las clases y precios."
+            className="shrink-0"
           >
-            <MessageCircle className="size-4" />
             Preguntar
-            <ArrowRight className="size-4" />
-          </a>
+          </WhatsAppButton>
         </div>
       </div>
     </section>

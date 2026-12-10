@@ -1,26 +1,22 @@
 import { MessageCircle, UserRound, Smartphone } from "lucide-react";
-
-const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
+import { SectionHeading } from "./ui/section-heading";
 
 const cards = [
   {
     icon: MessageCircle,
-    accent: "text-[#C81D25]",
-    ring: "bg-rose-50",
+    tile: "bg-flag",
     title: "Habla desde el primer día",
     body: "Las escuelas se enfocan en la gramática. Nosotros nos enfocamos en la confianza y la conversación. Menos teoría, más hablar.",
   },
   {
     icon: UserRound,
-    accent: "text-[#0E295C]",
-    ring: "bg-blue-50",
+    tile: "bg-navy",
     title: "Clases 100% 1 a 1",
     body: "No hay grupos. Toda la atención es para ti o para tu hijo: el ritmo, los temas y el nivel se ajustan en cada clase.",
   },
   {
     icon: Smartphone,
-    accent: "text-[#16A34A]",
-    ring: "bg-emerald-50",
+    tile: "bg-wa",
     title: "Por WhatsApp, donde estés",
     body: "Tomas tus clases por WhatsApp desde tu laptop o celular. Sin salones, sin traslados y sin instalar nada.",
   },
@@ -28,54 +24,37 @@ const cards = [
 
 export default function WhyDifferent() {
   return (
-    <section
-      className="border-t border-slate-200/70 bg-[#F8FAFC] px-6 py-24"
-      id="por-que"
-    >
-      <div className="mx-auto max-w-6xl">
-        <div className="mb-14 text-center">
-          <p
-            className="mb-3 text-xs font-semibold tracking-[0.2em] text-[#C81D25] uppercase"
-            style={font}
-          >
-            ¿Por qué somos diferentes?
-          </p>
-          <h2
-            className="text-3xl font-extrabold tracking-tight text-[#0E295C] md:text-4xl"
-            style={font}
-          >
-            El único inglés que mejora
-            <br />
-            <span className="text-[#C81D25]">es el que usas.</span>
-          </h2>
-        </div>
-
+    <section id="por-que" className="bg-sky px-4 py-20 sm:py-24">
+      <div className="mx-auto flex max-w-6xl flex-col gap-14">
+        <SectionHeading
+          eyebrow="¿Por qué somos diferentes?"
+          title={
+            <>
+              El único inglés que mejora{" "}
+              <span className="text-flag">es el que usas.</span>
+            </>
+          }
+        />
         <div className="grid gap-6 md:grid-cols-3">
           {cards.map((c) => {
             const Icon = c.icon;
             return (
-              <div
+              <article
                 key={c.title}
-                className="rounded-2xl border border-slate-200/90 bg-white p-7 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md"
+                className="flex flex-col gap-4 rounded-2xl border-4 border-navy bg-card p-7 shadow-[6px_6px_0_0_var(--navy)]"
               >
                 <span
-                  className={`mb-5 flex size-11 items-center justify-center rounded-xl ${c.ring}`}
+                  className={`flex size-14 items-center justify-center rounded-xl text-primary-foreground ${c.tile}`}
                 >
-                  <Icon className={`size-5 ${c.accent}`} />
+                  <Icon className="size-7" aria-hidden="true" />
                 </span>
-                <h3
-                  className="mb-2 text-lg font-bold text-[#0E295C]"
-                  style={font}
-                >
+                <h3 className="font-heading text-3xl leading-none font-extrabold text-navy uppercase">
                   {c.title}
                 </h3>
-                <p
-                  className="text-sm leading-relaxed text-slate-600"
-                  style={font}
-                >
+                <p className="text-base leading-relaxed text-navy/80">
                   {c.body}
                 </p>
-              </div>
+              </article>
             );
           })}
         </div>

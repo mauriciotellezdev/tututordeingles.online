@@ -1,23 +1,27 @@
-import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
-import { Manrope } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Barlow, Barlow_Condensed } from "next/font/google";
 import "../globals.css";
 
 import Header from "./layout/header";
 import Footer from "./layout/footer";
 import { AnalyticsAndConsent } from "@/shared/analytics/analytics-and-consent";
 
-const plusJakarta = Plus_Jakarta_Sans({
+const barlow = Barlow({
   subsets: ["latin"],
-  variable: "--font-jakarta",
-  weight: ["300", "400", "500", "600", "700", "800"],
+  variable: "--font-body",
+  weight: ["400", "500", "600", "700"],
 });
 
-const manrope = Manrope({
+const barlowCondensed = Barlow_Condensed({
   subsets: ["latin"],
   variable: "--font-display",
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["600", "700", "800", "900"],
+  style: ["normal", "italic"],
 });
+
+export const viewport: Viewport = {
+  themeColor: "#0b2a5b",
+};
 
 const BASE =
   process.env.NEXT_PUBLIC_APP_URL || "https://tututordeingles.online";
@@ -74,10 +78,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="es" className="scroll-smooth" suppressHydrationWarning>
-      <body
-        className={`${plusJakarta.variable} ${manrope.variable} bg-[#0f1729] text-white antialiased`}
-      >
+    <html
+      lang="es"
+      className={`${barlow.variable} ${barlowCondensed.variable} scroll-smooth bg-background`}
+      suppressHydrationWarning
+    >
+      <body className="bg-background font-sans text-foreground antialiased">
         <Header />
         {children}
         <Footer />
