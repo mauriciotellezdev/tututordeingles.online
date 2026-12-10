@@ -37,19 +37,19 @@ const faqs = [
 export default function Faq() {
   return (
     <section
-      className="border-t border-slate-200/80 bg-[#F0F5FC] px-6 py-24"
+      className="border-t border-slate-200/70 bg-white px-6 py-24"
       id="preguntas"
     >
       <div className="mx-auto max-w-3xl">
         <div className="mb-12 text-center">
           <p
-            className="mb-3 text-xs font-extrabold tracking-[0.22em] text-[#D61F2C] uppercase"
+            className="mb-3 text-xs font-semibold tracking-[0.2em] text-[#C81D25] uppercase"
             style={font}
           >
             Preguntas frecuentes
           </p>
           <h2
-            className="text-3xl font-black text-[#0B2866] md:text-4xl"
+            className="text-3xl font-extrabold tracking-tight text-[#0E295C] md:text-4xl"
             style={font}
           >
             Lo que quieres saber
@@ -60,14 +60,14 @@ export default function Faq() {
           {faqs.map((f) => (
             <details
               key={f.q}
-              className="group rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition-colors open:border-[#0B2866]/35"
+              className="group rounded-2xl border border-slate-200/90 bg-[#F8FAFC] p-5 transition-colors open:border-[#0E295C]/25 open:bg-white"
             >
               <summary
-                className="flex cursor-pointer list-none items-center justify-between text-sm font-extrabold text-[#0B2866]"
+                className="flex cursor-pointer list-none items-center justify-between text-sm font-bold text-[#0E295C]"
                 style={font}
               >
                 {f.q}
-                <span className="ml-4 inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-[#0B2866]/8 text-base font-black text-[#D61F2C] transition-transform duration-200 group-open:rotate-45">
+                <span className="ml-4 text-lg font-medium text-[#C81D25] transition-transform duration-200 group-open:rotate-45">
                   +
                 </span>
               </summary>
@@ -86,7 +86,7 @@ export default function Faq() {
             href={whatsappHref("Hola, tengo una pregunta sobre las clases.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-[#16A34A] px-8 py-4 text-sm font-extrabold text-white shadow-lg shadow-[#16A34A]/25 transition-all duration-200 hover:scale-[1.03] hover:bg-[#15803D]"
+            className="inline-flex items-center gap-2 rounded-full bg-[#16A34A] px-8 py-4 text-sm font-semibold text-white shadow-md shadow-emerald-600/20 transition-colors hover:bg-[#15803D]"
             style={font}
           >
             <MessageCircle className="size-4" />

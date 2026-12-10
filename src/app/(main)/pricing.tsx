@@ -33,31 +33,25 @@ const plans = [
 export default function Pricing() {
   return (
     <section
-      className="border-t border-slate-200/80 bg-[#F0F5FC] px-6 py-24"
+      className="border-t border-slate-200/70 bg-white px-6 py-24"
       id="precios"
     >
       <div className="mx-auto max-w-5xl">
         <div className="mb-14 text-center">
           <p
-            className="mb-3 text-xs font-extrabold tracking-[0.22em] text-[#D61F2C] uppercase"
+            className="mb-3 text-xs font-semibold tracking-[0.2em] text-[#C81D25] uppercase"
             style={font}
           >
-            Precios claros
+            Precios
           </p>
           <h2
-            className="text-3xl font-black text-[#0B2866] md:text-4xl"
+            className="text-3xl font-extrabold tracking-tight text-[#0E295C] md:text-4xl"
             style={font}
           >
-            Solo{" "}
-            <span className="inline-block rounded-xl bg-[#D61F2C] px-3 py-0.5 text-[#FACC15]">
-              $50 pesos
-            </span>{" "}
-            por hora.
-            <br />
-            <span>Siempre.</span>
+            <span className="text-[#C81D25]">$50 MXN</span> por hora. Siempre.
           </h2>
           <p
-            className="mx-auto mt-4 max-w-md text-sm leading-relaxed font-medium text-slate-600"
+            className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-slate-600"
             style={font}
           >
             Sin inscripción, sin mensualidad y sin letras chiquitas. Compras 1
@@ -69,23 +63,23 @@ export default function Pricing() {
           {plans.map((p) => (
             <div
               key={p.name}
-              className={`relative rounded-3xl border-2 p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lg ${
+              className={`relative rounded-3xl border p-8 transition-all duration-200 hover:-translate-y-0.5 ${
                 p.highlight
-                  ? "border-[#0B2866] bg-[#0B2866] text-white"
-                  : "border-slate-200 bg-white text-[#0B2866]"
+                  ? "border-[#0E295C] bg-[#0E295C] text-white shadow-xl shadow-[#0E295C]/15"
+                  : "border-slate-200/90 bg-[#F8FAFC] text-[#0E295C] shadow-xs"
               }`}
             >
               {p.highlight && (
                 <span
-                  className="absolute -top-3.5 right-6 rounded-full bg-[#FACC15] px-4 py-1 text-xs font-black tracking-wider text-[#0B2866] uppercase shadow-sm"
+                  className="absolute -top-3 right-6 rounded-full bg-[#C81D25] px-3.5 py-1 text-[11px] font-bold tracking-wider text-white uppercase shadow-xs"
                   style={font}
                 >
                   Más elegido
                 </span>
               )}
               <p
-                className={`text-xs font-extrabold tracking-[0.2em] uppercase ${
-                  p.highlight ? "text-[#FACC15]" : "text-[#D61F2C]"
+                className={`text-xs font-bold tracking-[0.18em] uppercase ${
+                  p.highlight ? "text-blue-200" : "text-slate-500"
                 }`}
                 style={font}
               >
@@ -93,15 +87,15 @@ export default function Pricing() {
               </p>
               <div className="mt-4 flex items-baseline gap-2" style={font}>
                 <span
-                  className={`text-5xl font-black ${
-                    p.highlight ? "text-[#FACC15]" : "text-[#0B2866]"
+                  className={`text-5xl font-extrabold tracking-tight ${
+                    p.highlight ? "text-white" : "text-[#0E295C]"
                   }`}
                 >
                   {p.price}
                 </span>
                 <span
-                  className={`text-sm font-semibold ${
-                    p.highlight ? "text-blue-100/80" : "text-slate-500"
+                  className={`text-sm font-medium ${
+                    p.highlight ? "text-blue-200" : "text-slate-500"
                   }`}
                 >
                   {p.unit}
@@ -119,19 +113,19 @@ export default function Pricing() {
                 {p.features.map((f) => (
                   <li
                     key={f}
-                    className={`flex items-center gap-3 text-sm font-medium ${
-                      p.highlight ? "text-white" : "text-slate-700"
+                    className={`flex items-center gap-3 text-sm ${
+                      p.highlight ? "text-white/95" : "text-slate-700"
                     }`}
                     style={font}
                   >
                     <span
                       className={`flex size-5 shrink-0 items-center justify-center rounded-full ${
                         p.highlight
-                          ? "bg-[#16A34A] text-white"
-                          : "bg-[#16A34A]/15 text-[#16A34A]"
+                          ? "bg-white/15 text-emerald-300"
+                          : "bg-emerald-100 text-[#16A34A]"
                       }`}
                     >
-                      <Check className="size-3 stroke-[3]" />
+                      <Check className="size-3 stroke-[2.75]" />
                     </span>
                     {f}
                   </li>
@@ -142,14 +136,14 @@ export default function Pricing() {
         </div>
 
         <div
-          className="mx-auto mt-8 flex max-w-3xl flex-col items-start gap-4 rounded-2xl border-2 border-[#0B2866]/15 bg-white p-6 shadow-sm sm:flex-row sm:items-center"
+          className="mx-auto mt-8 flex max-w-3xl flex-col items-start gap-4 rounded-2xl border border-slate-200/90 bg-[#F8FAFC] p-6 sm:flex-row sm:items-center"
           style={font}
         >
-          <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#D61F2C]/10">
-            <Banknote className="size-6 text-[#D61F2C]" />
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+            <Banknote className="size-5" />
           </span>
           <div className="flex-1">
-            <p className="text-sm font-extrabold text-[#0B2866]">
+            <p className="text-sm font-bold text-[#0E295C]">
               Pagas por OXXO o transferencia bancaria
             </p>
             <p className="mt-1 text-xs leading-relaxed text-slate-600">
@@ -163,7 +157,7 @@ export default function Pricing() {
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#16A34A] px-6 py-3 text-sm font-extrabold text-white shadow-md transition-all hover:scale-[1.03] hover:bg-[#15803D]"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#16A34A] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#15803D]"
           >
             <MessageCircle className="size-4" />
             Preguntar
