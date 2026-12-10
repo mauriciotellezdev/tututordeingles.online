@@ -1,4 +1,4 @@
-import { MessageCircle, Users, Sparkles } from "lucide-react";
+import { MessageCircle, UserRound, Smartphone } from "lucide-react";
 
 const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
 
@@ -11,18 +11,18 @@ const cards = [
     body: "Las escuelas se enfocan en la gramática. Nosotros nos enfocamos en la confianza y la conversación. Menos teoría, más hablar.",
   },
   {
-    icon: Users,
+    icon: UserRound,
     accent: "text-emerald-400",
     ring: "bg-emerald-500/10 border-emerald-500/20",
-    title: "Grupos pequeños",
-    body: "Máximo 6 personas por grupo. Todos tienen tiempo de hablar, en un ambiente relajado donde nadie se siente juzgado.",
+    title: "Clases 100% 1 a 1",
+    body: "No hay grupos. Toda la atención es para ti o para tu hijo: el ritmo, los temas y el nivel se ajustan en cada clase.",
   },
   {
-    icon: Sparkles,
+    icon: Smartphone,
     accent: "text-violet-300",
     ring: "bg-violet-500/10 border-violet-500/20",
-    title: "Inglés en la vida real",
-    body: "Nos reunimos en cafeterías, mercados, parques y eventos para usar el inglés en situaciones reales — no en un salón de clases.",
+    title: "Por WhatsApp, donde estés",
+    body: "Tomas tus clases por WhatsApp desde tu laptop o celular. Sin salones, sin traslados y sin instalar nada.",
   },
 ];
 

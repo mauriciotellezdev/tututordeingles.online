@@ -201,17 +201,17 @@ All new pages must follow a **hub-and-spoke** structure.
 
 ### Levels
 
-| Level | Type | Examples | Word Count |
-|-------|------|----------|------------|
-| 1 | Existing conversion pages (untouched) | `/`, `/signup` | — |
-| 2 | SEO hub pages | `/english-for-job-interviews` | 2000–4000 |
-| 3 | Supporting blog posts | `/blog/25-common-interview-questions-in-english` | 1200–2500 |
+| Level | Type                                  | Examples                                         | Word Count |
+| ----- | ------------------------------------- | ------------------------------------------------ | ---------- |
+| 1     | Existing conversion pages (untouched) | `/`, `/join`                                     | —          |
+| 2     | SEO hub pages                         | `/english-for-job-interviews`                    | 2000–4000  |
+| 3     | Supporting blog posts                 | `/blog/25-common-interview-questions-in-english` | 1200–2500  |
 
 ### Every Blog Post Must Link To
 
 1. **Its parent hub page** — using relevant anchor text (e.g., "English for Job Interviews Guide")
 2. **2–4 related articles** — to build topical relevance
-3. **One conversion page** — near the end (e.g., "Book a private English tutoring session" → `/signup`)
+3. **One conversion page** — near the end (e.g., "Book a private English tutoring session" → `/join`)
 
 ### Every Hub Page Must Link To
 
@@ -335,8 +335,8 @@ FAQ schema should match on-page text exactly. Do not use it on pages that do not
 
 Google values unique content and evidence of expertise.
 
-| ❌ Bad | ✅ Good |
-|--------|---------|
+| ❌ Bad                | ✅ Good                                                                   |
+| --------------------- | ------------------------------------------------------------------------- |
 | "Excelente profesor." | "Conseguí un empleo remoto después de mejorar mi inglés durante 6 meses." |
 
 Add:
@@ -531,22 +531,22 @@ Join groups for remote workers, programmers, job seekers, and English learners i
 
 ## Publishing Schedule
 
-| Phase | Content | Timeline |
-|-------|---------|----------|
-| **1** | 5 hub pages + 10 supporting pages | — |
-| **2** | 10–20 more supporting pages | — |
-| **3** | Expand based on Search Console and Bing query data | — |
-| **Total** | 30–50 high-intent content pages | — |
+| Phase     | Content                                            | Timeline |
+| --------- | -------------------------------------------------- | -------- |
+| **1**     | 5 hub pages + 10 supporting pages                  | —        |
+| **2**     | 10–20 more supporting pages                        | —        |
+| **3**     | Expand based on Search Console and Bing query data | —        |
+| **Total** | 30–50 high-intent content pages                    | —        |
 
 ---
 
 ## 30-Day Action Plan
 
-| Week | Actions |
-|------|---------|
-| **1** | Set up Google Search Console, Bing Webmaster Tools, sitemap submission, and IndexNow |
-| **2** | Add breadcrumb structured data and strengthen About/trust signals |
-| **3** | Publish 2–3 high-intent hub or landing pages for the strongest cluster |
+| Week  | Actions                                                                               |
+| ----- | ------------------------------------------------------------------------------------- |
+| **1** | Set up Google Search Console, Bing Webmaster Tools, sitemap submission, and IndexNow  |
+| **2** | Add breadcrumb structured data and strengthen About/trust signals                     |
+| **3** | Publish 2–3 high-intent hub or landing pages for the strongest cluster                |
 | **4** | Get 5 Google reviews, 3–5 legitimate directory listings, and 1 relevant guest mention |
 
 ---

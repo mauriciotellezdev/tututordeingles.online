@@ -3,12 +3,15 @@ import { notFound } from "next/navigation";
 import { blogPosts } from "@/lib/blog-posts";
 import { LandingPage } from "@/shared/seo/landing-page";
 
-const BASE = process.env.NEXT_PUBLIC_APP_URL || "https://tututordeingles.online";
+const BASE =
+  process.env.NEXT_PUBLIC_APP_URL || "https://tututordeingles.online";
 const slug = "star-method-interview-answers";
 const spanishSlug = "metodo-star-para-entrevistas-en-ingles";
 const spanishHub = "ingles-para-entrevistas-de-trabajo";
 
-const post = blogPosts.find((item) => item.slug === slug && item.kind === "landing");
+const post = blogPosts.find(
+  (item) => item.slug === slug && item.kind === "landing"
+);
 
 export const metadata: Metadata = post
   ? {
@@ -62,7 +65,10 @@ export default function Page() {
       pageUrl={`${BASE}/${slug}`}
       breadcrumbs={[
         { label: "Home", href: "/" },
-        { label: "English for Job Interviews", href: "/english-for-job-interviews" },
+        {
+          label: "English for Job Interviews",
+          href: "/english-for-job-interviews",
+        },
         { label: post.title, href: `/star-method-interview-answers` },
       ]}
       relatedSlugs={post.relatedSlugs}

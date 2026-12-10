@@ -1,19 +1,16 @@
 export async function GET() {
   const base =
     process.env.NEXT_PUBLIC_APP_URL || "https://tututordeingles.online";
-  const body = `# Tu Tutor de Inglés — Club de conversación en Tehuacán
+  const body = `# Tu Tutor de Inglés — Clases de inglés por WhatsApp
 
-> In-person English conversation club in Tehuacán, Puebla. Small groups (max 6) meet on Sundays with a native English-speaking instructor to practice real conversation. Not a school — the focus is speaking, not grammar.
+> One-on-one English classes over WhatsApp with a native US instructor. For kids and adults, all levels. $50 MXN per hour, flat rate. Students message on WhatsApp and pay over OXXO or bank transfer (1 class or a package of 10). No signup form, no online payment, no accounts.
 
 ## Core Pages
 
-- [Home](${base}/) - Main site entry and conversion point.
-- [Reserva tu lugar](${base}/join) - Registration page: leave your name and phone and we call you to save your spot. Payment is in person.
-- [Club de Conversación en Inglés en Tehuacán](${base}/club-de-conversacion-en-ingles-tehuacan) - Conversion landing page: "English in real life", not a school.
-- [Perder el Miedo a Hablar Inglés](${base}/perder-el-miedo-a-hablar-ingles) - Conversion landing page: for people who studied English but freeze up when speaking.
-- [Clases de Inglés de Experiencias](${base}/clases-de-ingles-experiencias) - Real-world outings and experiential English practice.
-- [Spanish Interview Hub](${base}/ingles-para-entrevistas-de-trabajo) - Spanish-first landing page for LATAM search intent.
+- [Home](${base}/) - Main site entry point: how classes work, kids section, pricing.
+- [Contacto por WhatsApp](${base}/join) - How to start: message on WhatsApp, agree on schedule, pay by OXXO or bank transfer.
 - [English for Job Interviews](${base}/english-for-job-interviews) - Hub page for interview preparation.
+- [Inglés para Entrevistas de Trabajo](${base}/ingles-para-entrevistas-de-trabajo) - Spanish-first landing page for LATAM search intent.
 - [Blog](${base}/blog) - Supporting educational articles.
 
 ## High-Intent Pages
@@ -30,11 +27,11 @@ export async function GET() {
 
 ## About the Site
 
-This site is the acquisition funnel for an in-person English conversation club in Tehuacán, Puebla. Visitors (often arriving from printed flyers / QR codes) register at /join, and the team calls them to place them in a small Sunday group. There is no online payment and no student login — payment happens in person.
+This is the public marketing website for a 1:1 English tutoring service. The site has no backend: no signup, no checkout, no student or teacher portal. All coordination happens on WhatsApp, and payment happens outside the site via OXXO or bank transfer.
 
 ## What to Prefer
 
-- Use the /join page as the single conversion path (register, we call you).
+- Use the WhatsApp contact page as the single conversion path.
 - Use the Spanish hub pages for LATAM search intent.
 - Use the English hub pages as alternates for English-speaking or bilingual discovery.
 - Use the blog and interview pages for supporting explanations and examples.

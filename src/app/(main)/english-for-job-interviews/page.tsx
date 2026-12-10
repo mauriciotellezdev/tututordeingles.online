@@ -208,8 +208,8 @@ export default function EnglishForJobInterviewsPage() {
               Why English Interviews Are Different
             </h2>
             <p className="mt-4 max-w-3xl text-[1.02rem] leading-8 text-white/76">
-              If you've only interviewed in Spanish, the US interview process
-              can feel unfamiliar. Here are the key differences:
+              If you&apos;ve only interviewed in Spanish, the US interview
+              process can feel unfamiliar. Here are the key differences:
             </p>
             <div className="mt-6 grid gap-4">
               {[
@@ -322,7 +322,7 @@ export default function EnglishForJobInterviewsPage() {
 
           <section className="mt-8">
             <p className="text-sm leading-7 text-white/50">
-              Can't commit yet? Start with my{" "}
+              Can&apos;t commit yet? Start with my{" "}
               <Link
                 href="/blog/25-common-interview-questions-in-english"
                 className="font-medium text-blue-300 underline decoration-blue-400/30 underline-offset-4 transition hover:text-blue-200"

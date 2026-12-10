@@ -140,6 +140,8 @@
   h5,
   h6,
   .font-heading {
-    font-family: var(--font-display), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+    font-family:
+      var(--font-display), var(--font-jakarta), ui-sans-serif, system-ui,
+      sans-serif;
   }
 }

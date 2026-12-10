@@ -65,22 +65,22 @@ const EN_FAQS: LandingFAQ[] = [
   {
     question: "How much does a class cost?",
     answer:
-      "Pricing lives on the existing pricing page so visitors can compare options and book without friction.",
+      "$50 MXN per hour, flat rate. You can take 1 class or a package of 10.",
   },
   {
     question: "Are the classes one-on-one?",
     answer:
-      "Yes. The tutoring funnel is centered on private one-on-one sessions tailored to the learner's goal.",
+      "Yes. All classes are private 1:1 sessions over WhatsApp, for kids and adults, tailored to the learner's age and level.",
   },
   {
     question: "Do I need prior knowledge?",
     answer:
-      "No. The content is designed for professionals at different levels, from intermediate learners to advanced speakers refining interview performance.",
+      "No. The content is designed for all levels, from beginners to advanced speakers refining interview performance.",
   },
   {
-    question: "Do you use Google Meet?",
+    question: "How do I book and pay?",
     answer:
-      "The booking flow explains the delivery method and session details during checkout.",
+      "Message me on WhatsApp to agree on a schedule. Payment is by OXXO or bank transfer; there is no online checkout.",
   },
 ];
 
@@ -88,22 +88,22 @@ const ES_FAQS: LandingFAQ[] = [
   {
     question: "¿Cuánto cuesta una clase?",
     answer:
-      "El precio se muestra en la página de planes para que puedas comparar opciones y reservar sin fricción.",
+      "$50 MXN por hora, precio parejo. Puedes tomar 1 clase o un paquete de 10.",
   },
   {
     question: "¿Las clases son individuales?",
     answer:
-      "Sí. El proceso está pensado para sesiones privadas uno a uno, adaptadas a tu objetivo.",
+      "Sí. Todas son sesiones privadas 1 a 1 por WhatsApp, para niños y adultos, adaptadas a tu edad y nivel.",
   },
   {
     question: "¿Necesito conocimientos previos?",
     answer:
-      "No. El contenido está pensado para profesionales en distintos niveles, desde un nivel intermedio hasta hablantes avanzados que quieren pulir su desempeño en entrevistas.",
+      "No. El contenido está pensado para todos los niveles, desde principiantes hasta hablantes avanzados que quieren pulir su desempeño en entrevistas.",
   },
   {
-    question: "¿Usan Google Meet?",
+    question: "¿Cómo agendo y pago?",
     answer:
-      "El flujo de reserva explica el medio de la clase y los detalles de la sesión durante el checkout.",
+      "Escríbeme por WhatsApp para acordar horario. El pago es por OXXO o transferencia bancaria; no hay checkout en línea.",
   },
 ];
 

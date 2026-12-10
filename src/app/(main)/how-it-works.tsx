@@ -5,33 +5,33 @@ const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
 const steps = [
   {
     number: "01",
-    title: "Regístrate",
+    title: "Escríbeme por WhatsApp",
     description:
-      "Déjanos tu nombre y teléfono en menos de un minuto. Sin pagos en línea.",
+      "Cuéntame tu nombre, tu edad (o la de tu hijo) y qué quieres lograr. Sin formularios ni cuentas.",
     color: "text-blue-400",
     bg: "bg-blue-500/10 border-blue-500/20",
   },
   {
     number: "02",
-    title: "Te llamamos",
+    title: "Platicamos de tu nivel",
     description:
-      "Te contactamos para conocer tu nivel y apartar tu lugar en un grupo de máximo 6 personas.",
+      "Te hago unas preguntas rápidas por chat para saber de dónde partimos y qué necesitas practicar.",
     color: "text-violet-400",
     bg: "bg-violet-500/10 border-violet-500/20",
   },
   {
     number: "03",
-    title: "Llega al punto de encuentro",
+    title: "Elige 1 clase o 10",
     description:
-      "Nos vemos el domingo en Tehuacán. Empezamos en Starbucks; luego rotamos por cafés, mercados y parques.",
+      "$50 MXN por hora, parejo. Empieza con una clase o toma un paquete de 10 para avanzar más rápido.",
     color: "text-emerald-400",
     bg: "bg-emerald-500/10 border-emerald-500/20",
   },
   {
     number: "04",
-    title: "Empieza a hablar",
+    title: "Paga y agenda",
     description:
-      "Conversación 100% en inglés, adaptada a tu nivel. Te vas con más confianza y ganas de volver.",
+      "Paga por OXXO o transferencia bancaria. Confirmamos horario y tu primera clase es por WhatsApp.",
     color: "text-amber-400",
     bg: "bg-amber-500/10 border-amber-500/20",
   },
@@ -60,8 +60,8 @@ export default function HowItWorks() {
             className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-white/40"
             style={font}
           >
-            Sin trámites ni exámenes de admisión. Te registras y nosotros
-            hacemos el resto.
+            Sin formularios ni exámenes de admisión. Todo se coordina por
+            WhatsApp.
           </p>
         </div>
 

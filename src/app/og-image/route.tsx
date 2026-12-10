@@ -13,7 +13,7 @@ export function GET(request: Request) {
   );
   const subtitle = (
     searchParams.get("subtitle") ||
-    "Club de conversación en Tehuacán · grupos pequeños · instructor estadounidense"
+    "Clases de inglés 1 a 1 por WhatsApp · niños y adultos · $50 MXN por hora"
   ).slice(0, 120);
 
   return new ImageResponse(
@@ -90,7 +90,7 @@ export function GET(request: Request) {
             borderRadius: 999,
           }}
         >
-          Primera clase gratis
+          $50 MXN / hora
         </div>
         <div style={{ color: "#5b6b8c", fontSize: 24 }}>
           tututordeingles.online

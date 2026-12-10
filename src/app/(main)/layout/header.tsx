@@ -2,7 +2,9 @@
 
 import { useState, useEffect } from "react";
 import { Button } from "@/shared/ui/button";
+import { MessageCircle } from "lucide-react";
 import Link from "next/link";
+import { whatsappHref } from "@/shared/seo/business";
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -15,9 +17,10 @@ export default function Header() {
   }, []);
 
   const navLinks = [
-    { label: "Cómo funciona", href: "#como-funciona" },
-    { label: "Próximas sesiones", href: "#calendario" },
-    { label: "Preguntas", href: "#preguntas" },
+    { label: "Cómo funciona", href: "/#como-funciona" },
+    { label: "Niños", href: "/#ninos" },
+    { label: "Precios", href: "/#precios" },
+    { label: "Preguntas", href: "/#preguntas" },
     { label: "Blog", href: "/blog" },
   ];
 
@@ -62,14 +65,19 @@ export default function Header() {
           className="hidden items-center gap-3 md:flex"
           style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
-          <Link href="/join">
+          <a
+            href={whatsappHref("Hola, me interesan las clases de inglés.")}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <Button
               size="sm"
-              className="rounded-full bg-blue-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition-all duration-300 hover:scale-[1.02] hover:bg-blue-400"
+              className="flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 transition-all duration-300 hover:scale-[1.02] hover:bg-emerald-400"
             >
-              Reserva tu lugar
+              <MessageCircle className="size-4" />
+              WhatsApp
             </Button>
-          </Link>
+          </a>
         </div>
 
         {/* Mobile hamburger */}
@@ -111,14 +119,20 @@ export default function Header() {
             </Link>
           ))}
           <div className="flex flex-col gap-3 border-t border-white/[0.07] pt-2">
-            <Link href="/join" onClick={() => setMenuOpen(false)}>
+            <a
+              href={whatsappHref("Hola, me interesan las clases de inglés.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMenuOpen(false)}
+            >
               <Button
                 size="sm"
-                className="w-fit rounded-full bg-blue-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-400"
+                className="flex w-fit items-center gap-2 rounded-full bg-emerald-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 hover:bg-emerald-400"
               >
-                Reserva tu lugar
+                <MessageCircle className="size-4" />
+                WhatsApp
               </Button>
-            </Link>
+            </a>
           </div>
         </nav>
       </div>

@@ -1,31 +1,36 @@
-import Link from "next/link";
+import { MessageCircle } from "lucide-react";
+import { whatsappHref } from "@/shared/seo/business";
 
 const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
 
 const faqs = [
   {
     q: "¿Necesito saber inglés?",
-    a: "No. Tenemos grupos para principiantes. La conversación se adapta a tu nivel para que participes desde el primer día.",
+    a: "No. Atiendo todos los niveles, desde principiantes. La clase se adapta a tu nivel para que empieces desde el primer día.",
   },
   {
-    q: "¿Es una escuela?",
-    a: "No. Somos un club de conversación enfocado en hablar. Nada de exámenes, tareas ni libros de texto.",
+    q: "¿Las clases son en grupo?",
+    a: "No. Todas las clases son 1 a 1: para ti o para tu hijo, con toda la atención del instructor.",
   },
   {
     q: "¿Cuánto cuesta?",
-    a: "$200 por sesión. El pago es en persona (efectivo o transferencia). No se paga nada en línea.",
+    a: "$50 MXN por hora, parejo. Puedes tomar 1 clase o un paquete de 10.",
   },
   {
-    q: "¿Cuántas personas hay por grupo?",
-    a: "Máximo 6 personas, para que todos tengan tiempo de hablar en un ambiente relajado.",
+    q: "¿Cómo se paga?",
+    a: "Por OXXO o transferencia bancaria. No hay pagos en línea en el sitio: lo acordamos por WhatsApp y pagas antes de tu primera clase.",
   },
   {
-    q: "¿Dónde y cuándo se reúnen?",
-    a: "Los domingos en Tehuacán, a las 11:00 AM y a las 5:00 PM. Empezamos en Starbucks y luego rotamos por cafés, mercados, parques y eventos.",
+    q: "¿Dónde son las clases?",
+    a: "Por WhatsApp. Tomas la clase desde tu laptop o tu celular, sin traslados ni salones.",
   },
   {
-    q: "¿Cómo me uno?",
-    a: "Déjanos tu nombre y teléfono en el registro. Te llamamos para apartar tu lugar y darte la dirección exacta del domingo.",
+    q: "¿Atiendes niños?",
+    a: "Sí. Doy clases a niños de todas las edades, con material adaptado a su edad y su nivel: lectura, vocabulario, sintaxis, juegos y cuentos.",
+  },
+  {
+    q: "¿Cómo empiezo?",
+    a: "Escríbeme por WhatsApp. Me cuentas tu nombre, tu edad (o la de tu hijo) y qué quieres practicar, y agendamos tu primera clase.",
   },
 ];
 
@@ -77,13 +82,16 @@ export default function Faq() {
         </div>
 
         <div className="mt-12 text-center">
-          <Link
-            href="/join"
-            className="inline-flex items-center gap-2 rounded-full bg-blue-500 px-8 py-4 text-sm font-semibold text-white shadow-lg shadow-blue-500/25 transition-all duration-300 hover:scale-[1.02] hover:bg-blue-400"
+          <a
+            href={whatsappHref("Hola, tengo una pregunta sobre las clases.")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-8 py-4 text-sm font-semibold text-white shadow-lg shadow-emerald-500/25 transition-all duration-300 hover:scale-[1.02] hover:bg-emerald-400"
             style={font}
           >
-            Reserva tu lugar
-          </Link>
+            <MessageCircle className="size-4" />
+            Preguntar por WhatsApp
+          </a>
         </div>
       </div>
     </section>

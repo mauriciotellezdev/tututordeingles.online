@@ -3,13 +3,16 @@ import { notFound } from "next/navigation";
 import { blogPosts } from "@/lib/blog-posts";
 import { LandingPage } from "@/shared/seo/landing-page";
 
-const BASE = process.env.NEXT_PUBLIC_APP_URL || "https://tututordeingles.online";
+const BASE =
+  process.env.NEXT_PUBLIC_APP_URL || "https://tututordeingles.online";
 const OG_IMAGE = "/og-interviews-es.png";
 const slug = "como-describir-experiencia-laboral-en-ingles";
 const englishSlug = "how-to-describe-work-experience";
 const hubSlug = "ingles-para-entrevistas-de-trabajo";
 
-const post = blogPosts.find((item) => item.slug === slug && item.kind === "landing");
+const post = blogPosts.find(
+  (item) => item.slug === slug && item.kind === "landing"
+);
 
 export const metadata: Metadata = post
   ? {
@@ -32,7 +35,7 @@ export const metadata: Metadata = post
         locale: "es_MX",
         type: "article",
         images: [
-        {
+          {
             url: OG_IMAGE,
             width: 1200,
             height: 630,

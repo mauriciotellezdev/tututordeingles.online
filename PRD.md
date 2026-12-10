@@ -1,48 +1,37 @@
 # Product Requirements Document
 
+## What this is
+
+The public marketing website (`www`) for Tu Tutor de Inglés. It is separate
+from the tutoring tools we build with AI. This site has **no backend**.
+
 ## Functional Requirements
 
-- [ ] Development/Production "switch" (keys)
-- [ ] Mobile/Desktop responsive layout
-- [ ] Landing page is in Espanol
-    - [ ] Explain how it works
-    - [ ] Show pricing ($300 single, $2400 for 10) (get 2 free)
-    - [ ] About your tutor
-- [ ] Students can sign up
-    - [ ] Enter name, phone number and email
-    - [ ] Take a placement test
-    - [ ] See results
-    - [ ] Book intro call (google meet)
-    - [ ] See Dashboard
-- [ ] Booking
-    - [ ] Pick a date at least 24 hours in the future
-    - [ ] Pick an available hour time slot
-    - [ ] Intro call is free
-    - [ ] Tutoring session is paid (stripe)
-    - [ ] Stripe integration
-    - [ ] Email booked session with .ics to student and teacher
-- [ ] Students can log in (email code)
-- [ ] Teacher can log in (email code)
-- [ ] Student Dashboard
-    - [ ] View placement results
-    - [ ] See upcoming sessions
-    - [ ] Buy Credits (stripe)
-    - [ ] Email/Whatsapp teacher
-    - [ ] Sign out
-- [ ] Teacher Dashboard
-    - [ ] View upcoming sessions
-    - [ ] See active students (booked/paid in the last 30 days)
-    - [ ] Sign out
+- [x] Mobile/Desktop responsive layout
+- [x] Landing page in Spanish
+  - [x] Explain how classes work
+  - [x] Kids section: all ages, age- and level-appropriate, reading
+        comprehension, vocabulary, syntax, games, funny stories
+  - [x] Show pricing: $50 MXN per hour, flat rate, 1 class or 10
+  - [x] About your tutor
+- [x] Contact only via WhatsApp (no signup, no accounts, no forms)
+- [x] Payment outside the site: OXXO or bank transfer
+- [x] 1:1 classes only (no group lessons)
+- [x] Legal pages (privacy, terms, refunds)
+- [x] SEO: sitemap, robots, structured data, OG images, blog
 
+## Out of scope (lives in the tutoring tools project)
 
+- Student or teacher login/dashboards
+- Placement tests, booking calendar, credits
+- Stripe or any online payment
+- Campaign/QR tracking
+- Databases, email automation, session reminders
 
 ## Technology Stack
 
-- Typescript
+- TypeScript
 - React
-- NextJS
-- MongoDB (mongodb.com)
+- Next.js (App Router)
 - Tailwind CSS
-- Brevo (email)
-- Stripe (payment)
-
+- Playwright (e2e)

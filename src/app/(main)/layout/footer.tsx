@@ -1,14 +1,16 @@
 "use client";
 import Link from "next/link";
+import { whatsappHref } from "@/shared/seo/business";
 
 const currentYear = new Date().getFullYear();
 
 const links = {
   navegacion: [
-    { label: "Cómo funciona", href: "#como-funciona" },
-    { label: "Próximas sesiones", href: "#calendario" },
-    { label: "Preguntas frecuentes", href: "#preguntas" },
-    { label: "Reserva tu lugar", href: "/join" },
+    { label: "Cómo funciona", href: "/#como-funciona" },
+    { label: "Clases para niños", href: "/#ninos" },
+    { label: "Precios", href: "/#precios" },
+    { label: "Preguntas frecuentes", href: "/#preguntas" },
+    { label: "Contacto", href: "/join" },
     { label: "Blog", href: "/blog" },
   ],
   entrevistas: [
@@ -22,12 +24,8 @@ const links = {
   ],
   contacto: [
     {
-      label: "Correo",
-      href: "mailto:mauricio@tututordeingles.online",
-    },
-    {
-      label: "Club de conversación",
-      href: "/club-de-conversacion-en-ingles-tehuacan",
+      label: "WhatsApp",
+      href: whatsappHref("Hola, me interesan las clases de inglés."),
     },
   ],
   legal: [
@@ -56,8 +54,8 @@ export default function Footer() {
               className="mt-4 max-w-[200px] text-xs leading-relaxed text-white/25"
               style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
             >
-              Club de conversación en inglés. Grupos pequeños, en persona, en
-              Tehuacán.
+              Clases de inglés 1 a 1 por WhatsApp. Niños y adultos, $50 MXN por
+              hora.
             </p>
             <p
               className="mt-3 text-[11px] font-medium text-white/30"
@@ -78,15 +76,29 @@ export default function Footer() {
               <ul className="space-y-3">
                 {items.map((l) => (
                   <li key={l.href}>
-                    <Link
-                      href={l.href}
-                      target={l.href.startsWith("http") ? "_blank" : undefined}
-                      rel="noopener noreferrer"
-                      className="text-xs font-medium text-white/30 transition-colors duration-200 hover:text-white"
-                      style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
-                    >
-                      {l.label}
-                    </Link>
+                    {l.href.startsWith("http") ? (
+                      <a
+                        href={l.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs font-medium text-white/30 transition-colors duration-200 hover:text-white"
+                        style={{
+                          fontFamily: "'Plus Jakarta Sans', sans-serif",
+                        }}
+                      >
+                        {l.label}
+                      </a>
+                    ) : (
+                      <Link
+                        href={l.href}
+                        className="text-xs font-medium text-white/30 transition-colors duration-200 hover:text-white"
+                        style={{
+                          fontFamily: "'Plus Jakarta Sans', sans-serif",
+                        }}
+                      >
+                        {l.label}
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -105,7 +117,7 @@ export default function Footer() {
             className="text-[10px] text-white/15"
             style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
-            Reuniones presenciales · Pago en persona
+            Clases por WhatsApp · Pago en OXXO o transferencia
           </p>
         </div>
       </div>

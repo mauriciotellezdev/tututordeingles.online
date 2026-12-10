@@ -12,63 +12,57 @@ export const metadata: Metadata = {
 
 export default function TerminosPage() {
   return (
-    <LegalDoc title="Términos y Condiciones" updated="3 de julio de 2026">
+    <LegalDoc title="Términos y Condiciones" updated="7 de diciembre de 2026">
       <p>
-        Al registrarte y usar Tu Tutor de Inglés (“el servicio”), operado por
-        Mauricio Tellez en Tehuacán, Puebla, México, aceptas estos términos.
+        Al escribirme por WhatsApp y usar Tu Tutor de Inglés (“el servicio”),
+        operado por Mauricio Tellez en Tehuacán, Puebla, México, aceptas estos
+        términos.
       </p>
 
       <LegalSection heading="1. El servicio">
         <p>
-          Ofrecemos un club de conversación en inglés presencial en Tehuacán.
-          Para participar te registras con tu nombre y teléfono y nosotros te
-          llamamos para darte los detalles. El pago de las clases se realiza en
-          persona.
+          Ofrezco clases de inglés 1 a 1 por WhatsApp para niños y adultos, de
+          todos los niveles. Las clases se adaptan a la edad y al nivel de cada
+          persona. No hay clases en grupo. El precio es de $50 MXN por hora,
+          parejo, y puedes tomar 1 clase o un paquete de 10.
         </p>
       </LegalSection>
 
-      <LegalSection heading="2. Registro">
+      <LegalSection heading="2. Contacto y agendado">
         <p>
-          El registro se realiza a través del formulario del sitio, donde
-          proporcionas tu nombre y teléfono. Eres responsable de la veracidad de
-          los datos que proporcionas. Está prohibido enviar registros falsos o
-          duplicados para abusar de promociones.
+          No hay formularios ni cuentas en el sitio: el contacto y el agendado
+          se hacen por WhatsApp. Al escribirme proporcionas tu nombre, edad y
+          número de teléfono, y eres responsable de que esa información sea
+          correcta. En el caso de menores de edad, el trato se hace con el
+          padre, madre o tutor.
         </p>
       </LegalSection>
 
       <LegalSection heading="3. Pagos">
         <p>
-          Los precios se muestran en pesos mexicanos (MXN). El pago de las
-          clases se realiza en persona, en efectivo o por transferencia
-          bancaria. No procesamos pagos en línea a través del sitio.
+          Los precios se muestran en pesos mexicanos (MXN). El pago se realiza
+          por OXXO o transferencia bancaria antes de la clase. No procesamos
+          pagos en línea a través del sitio.
         </p>
       </LegalSection>
 
       <LegalSection heading="4. Agendado, cambios y cancelaciones">
         <p>
-          Si no puedes asistir a una sesión, contáctanos con al menos 24 horas
-          de anticipación para reprogramar. Las inasistencias sin aviso pueden
-          afectar tu lugar en el club.
+          Si no puedes asistir a una sesión, avísame por WhatsApp con al menos
+          24 horas de anticipación para reprogramar. Las inasistencias sin aviso
+          pueden no ser reembolsables.
         </p>
       </LegalSection>
 
-      <LegalSection heading="5. Referidos">
+      <LegalSection heading="5. Conducta esperada">
         <p>
-          Puedes recibir beneficios cuando invites a una persona nueva que se
-          registre y se una al club. Nos reservamos el derecho de anular
-          bonificaciones obtenidas de forma fraudulenta.
-        </p>
-      </LegalSection>
-
-      <LegalSection heading="6. Conducta esperada">
-        <p>
-          Esperamos respeto mutuo durante las clases. Nos reservamos el derecho
-          de suspender el servicio ante conductas abusivas, sin obligación de
+          Esperamos respeto mutuo durante las clases. Me reservo el derecho de
+          suspender el servicio ante conductas abusivas, sin obligación de
           reembolso en dichos casos.
         </p>
       </LegalSection>
 
-      <LegalSection heading="7. Reembolsos">
+      <LegalSection heading="6. Reembolsos">
         <p>
           Las condiciones de reembolso se detallan en nuestra{" "}
           <Link href="/reembolsos" className="text-blue-400 underline">
@@ -78,7 +72,7 @@ export default function TerminosPage() {
         </p>
       </LegalSection>
 
-      <LegalSection heading="8. Privacidad">
+      <LegalSection heading="7. Privacidad">
         <p>
           El tratamiento de tus datos se rige por nuestro{" "}
           <Link href="/aviso-de-privacidad" className="text-blue-400 underline">
@@ -88,7 +82,7 @@ export default function TerminosPage() {
         </p>
       </LegalSection>
 
-      <LegalSection heading="9. Cambios a los términos">
+      <LegalSection heading="8. Cambios a los términos">
         <p>
           Podemos actualizar estos términos; la versión vigente se publicará en
           esta página. El uso continuo del servicio implica la aceptación de los

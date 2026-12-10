@@ -13,9 +13,8 @@ export function LocalBusinessJsonLd() {
         "@id": `${BASE_URL}/#business`,
         name: BUSINESS.name,
         description:
-          "Clases privadas de inglés 1 a 1 en Tehuacán, Puebla y en línea. Inglés de negocios, conversación y preparación para entrevistas con un tutor nativo estadounidense.",
+          "Clases privadas de inglés 1 a 1 por WhatsApp para niños y adultos. Conversación, comprensión, vocabulario y preparación para entrevistas con un tutor nativo estadounidense.",
         url: BASE_URL,
-        email: BUSINESS.email,
         telephone: BUSINESS.phone,
         image: `${BASE_URL}/og-image`,
         priceRange: BUSINESS.priceRange,
@@ -42,6 +41,14 @@ export function LocalBusinessJsonLd() {
           name,
         })),
         availableLanguage: ["Spanish", "English"],
+        makesOffer: {
+          "@type": "Offer",
+          name: "Clase de inglés 1 a 1 por WhatsApp",
+          price: "50",
+          priceCurrency: "MXN",
+          description: "$50 MXN por hora. Paquete de 10 clases disponible.",
+          acceptedPaymentMethod: ["OXXO", "Transferencia bancaria"],
+        },
       },
       {
         "@type": "Person",
@@ -87,7 +94,8 @@ export function CourseJsonLd({
     },
     offers: {
       "@type": "Offer",
-      category: "Clases de inglés",
+      category: "Clases de inglés por WhatsApp",
+      price: "50",
       priceCurrency: BUSINESS.currency,
       availability: "https://schema.org/InStock",
     },

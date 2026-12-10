@@ -1,10 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { Button } from "@/shared/ui/button";
 import { Badge } from "@/shared/ui/badge";
 import Image from "next/image";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight, MessageCircle } from "lucide-react";
+import { whatsappHref } from "@/shared/seo/business";
 
 const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
 
@@ -18,7 +18,7 @@ export default function Hero() {
         {/* Left — copy */}
         <div>
           <Badge className="mb-6 rounded-full border border-blue-500/20 bg-blue-500/10 px-4 py-1.5 text-[11px] font-normal tracking-widest text-blue-400 uppercase">
-            Tehuacán · Club de conversación
+            Clases por WhatsApp · Todas las edades
           </Badge>
 
           <h1
@@ -42,30 +42,37 @@ export default function Hero() {
             className="mb-8 max-w-md text-sm leading-relaxed text-white/45"
             style={font}
           >
-            Nos reunimos cada domingo en Tehuacán, en grupos pequeños, para
-            practicar conversación real con un instructor estadounidense. Menos
-            teoría. Más conversación.
+            Clases particulares 1 a 1 por WhatsApp con un instructor
+            estadounidense. Para niños y adultos, a tu nivel. Menos teoría. Más
+            conversación.
           </p>
 
           <div className="mb-10 flex flex-wrap gap-3">
-            <Link href="/join">
+            <a
+              href={whatsappHref(
+                "Hola, me interesa tomar clases de inglés por WhatsApp."
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <Button
                 size="lg"
-                className="flex items-center gap-2 rounded-full bg-blue-500 px-7 py-6 text-sm font-semibold tracking-wide text-white shadow-lg shadow-blue-500/25 transition-all duration-300 hover:scale-[1.02] hover:bg-blue-400"
+                className="flex items-center gap-2 rounded-full bg-emerald-500 px-7 py-6 text-sm font-semibold tracking-wide text-white shadow-lg shadow-emerald-500/25 transition-all duration-300 hover:scale-[1.02] hover:bg-emerald-400"
                 style={font}
               >
-                Reserva tu lugar
-                <ChevronRight className="size-4" />
+                <MessageCircle className="size-4" />
+                Escríbeme por WhatsApp
               </Button>
-            </Link>
-            <a href="#calendario">
+            </a>
+            <a href="#precios">
               <Button
                 variant="ghost"
                 size="lg"
                 className="rounded-full border border-white/10 px-7 py-6 text-sm font-medium text-white/50 transition-all duration-300 hover:bg-white/5 hover:text-white"
                 style={font}
               >
-                Ver próximas sesiones →
+                Ver precios
+                <ChevronRight className="size-4" />
               </Button>
             </a>
           </div>
@@ -76,9 +83,9 @@ export default function Hero() {
             style={font}
           >
             {[
-              { value: "Máximo 6", label: "Personas por grupo" },
-              { value: "$200", label: "Por sesión" },
-              { value: "🇺🇸", label: "Instructor nativo" },
+              { value: "$50 MXN", label: "Por hora" },
+              { value: "1 a 1", label: "Clases privadas" },
+              { value: "Todas", label: "Las edades" },
             ].map((stat) => (
               <div key={stat.label}>
                 <p className="text-lg font-bold text-white">{stat.value}</p>
@@ -96,7 +103,7 @@ export default function Hero() {
               <div className="absolute inset-0 flex items-center justify-center">
                 <Image
                   src="/tutor-avatar.png"
-                  alt="Instructor del club de conversación"
+                  alt="Instructor de inglés"
                   fill
                   className="object-cover"
                 />
@@ -106,7 +113,7 @@ export default function Hero() {
                   Instructor estadounidense
                 </p>
                 <p className="mt-0.5 text-xs text-white/40" style={font}>
-                  Conversación 100% en inglés · adaptada a tu nivel
+                  Clases 1 a 1 · niños y adultos · por WhatsApp
                 </p>
               </div>
             </div>

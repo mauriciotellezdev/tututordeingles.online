@@ -17,7 +17,6 @@ export function AnalyticsAndConsent() {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-     
     try {
       const stored = localStorage.getItem(CONSENT_KEY) as Consent;
       // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -25,7 +24,7 @@ export function AnalyticsAndConsent() {
     } catch {
       /* localStorage unavailable */
     }
-     
+
     setReady(true);
   }, []);
 
@@ -77,8 +76,8 @@ fbq('track', 'PageView');`}
         <div className="fixed inset-x-0 bottom-0 z-[200] px-4 pb-4">
           <div className="mx-auto flex max-w-3xl flex-col items-start gap-3 rounded-2xl border border-white/10 bg-[#0f1729]/95 p-5 shadow-2xl backdrop-blur-xl sm:flex-row sm:items-center sm:justify-between">
             <p className="text-xs leading-relaxed text-white/60">
-              Usamos cookies para mantener tu sesión y, con tu permiso, medir el
-              rendimiento del sitio y nuestra publicidad. Consulta el{" "}
+              Usamos cookies para recordar tus preferencias y, con tu permiso,
+              medir el rendimiento del sitio y nuestra publicidad. Consulta el{" "}
               <Link
                 href="/aviso-de-privacidad"
                 className="text-blue-400 underline hover:text-blue-300"

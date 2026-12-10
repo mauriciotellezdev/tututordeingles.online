@@ -1,4 +1,3 @@
-import type { ReactNode } from "react";
 import { Link as LinkIcon, Share2 } from "lucide-react";
 
 interface ShareBarProps {
@@ -37,13 +36,19 @@ function buildShareLinks(url: string, title: string, description: string) {
   ];
 }
 
-export function ShareBar({ title, description, url, label, ctaLabel = "Share this page" }: ShareBarProps) {
+export function ShareBar({
+  title,
+  description,
+  url,
+  label,
+  ctaLabel = "Share this page",
+}: ShareBarProps) {
   const links = buildShareLinks(url, title, description);
 
   return (
     <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-5 sm:p-6">
       <div className="flex items-center gap-3">
-        <h2 className="text-xs font-semibold uppercase tracking-[0.24em] text-white/45">
+        <h2 className="text-xs font-semibold tracking-[0.24em] text-white/45 uppercase">
           {label}
         </h2>
         <div className="h-px flex-1 bg-white/10" />

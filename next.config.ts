@@ -24,11 +24,37 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // Retired local-SEO page → new conversation-club landing page. 301 so the
-      // old URL's ranking/backlinks carry over instead of being lost to a 404.
+      // Retired pages from the in-person club era. 301 so old links keep
+      // working instead of hitting a 404.
       {
         source: "/clases-de-ingles-en-tehuacan",
-        destination: "/club-de-conversacion-en-ingles-tehuacan",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/club-de-conversacion-en-ingles-tehuacan",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/perder-el-miedo-a-hablar-ingles",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/clases-de-ingles-experiencias",
+        destination: "/",
+        permanent: true,
+      },
+      // The teacher/student tools now live outside the public website.
+      {
+        source: "/teacher/:path*",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/q/:path*",
+        destination: "/",
         permanent: true,
       },
     ];

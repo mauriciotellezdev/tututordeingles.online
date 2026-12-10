@@ -2,10 +2,7 @@ module.exports = {
   create(context) {
     return {
       Literal(node) {
-        if (
-          typeof node.value === "string" &&
-          node.value.startsWith("/api/")
-        ) {
+        if (typeof node.value === "string" && node.value.startsWith("/api/")) {
           context.report({
             node,
             message:
