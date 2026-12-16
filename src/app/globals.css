@@ -50,6 +50,8 @@
 }
 
 :root {
+  --font-jakarta: Arial, Helvetica, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
