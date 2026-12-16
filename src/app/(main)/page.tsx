@@ -4,6 +4,7 @@ import HowItWorks from "./how-it-works";
 import AboutTutor from "./about";
 import Faq from "./faq";
 import LessonSample from "./lesson-sample";
+import Contact from "./contact";
 import { LocalBusinessJsonLd } from "@/shared/seo/local-business-jsonld";
 
 export default function LandingPage() {
@@ -20,6 +21,7 @@ export default function LandingPage() {
       <LessonSample />
       <AboutTutor />
       <Faq />
+      <Contact />
     </main>
   );
 }

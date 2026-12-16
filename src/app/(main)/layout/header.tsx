@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Button } from "@/shared/ui/button";
 import Link from "next/link";
 
 export default function Header() {
@@ -15,10 +14,10 @@ export default function Header() {
   }, []);
 
   const navLinks = [
-    { label: "Cómo funciona", href: "#como-funciona" },
-    { label: "Próximas sesiones", href: "#calendario" },
-    { label: "Preguntas", href: "#preguntas" },
-    { label: "Blog", href: "/blog" },
+    { label: "El método", href: "#como-funciona" },
+    { label: "Ejemplo de clase", href: "#muestra" },
+    { label: "Sobre el tutor", href: "#nosotros" },
+    { label: "Contacto", href: "#contacto" },
   ];
 
   return (
@@ -62,13 +61,8 @@ export default function Header() {
           className="hidden items-center gap-3 md:flex"
           style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
-          <Link href="/join">
-            <Button
-              size="sm"
-              className="rounded-full bg-blue-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition-all duration-300 hover:scale-[1.02] hover:bg-blue-400"
-            >
-              Reserva tu lugar
-            </Button>
+          <Link href="#contacto" className="rounded-full bg-blue-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition-all hover:bg-blue-400">
+              Pide tu sesión gratis
           </Link>
         </div>
 
@@ -110,16 +104,7 @@ export default function Header() {
               {link.label}
             </Link>
           ))}
-          <div className="flex flex-col gap-3 border-t border-white/[0.07] pt-2">
-            <Link href="/join" onClick={() => setMenuOpen(false)}>
-              <Button
-                size="sm"
-                className="w-fit rounded-full bg-blue-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-400"
-              >
-                Reserva tu lugar
-              </Button>
-            </Link>
-          </div>
+          <Link href="#contacto" onClick={() => setMenuOpen(false)} className="w-fit rounded-full bg-blue-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-400">Pide tu sesión gratis</Link>
         </nav>
       </div>
     </header>
