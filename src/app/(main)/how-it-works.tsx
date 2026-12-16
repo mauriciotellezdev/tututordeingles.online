@@ -1,39 +1,41 @@
-"use client";
-
 const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
 
 const steps = [
   {
     number: "01",
-    title: "Regístrate",
+    title: "Conéctate por WhatsApp",
     description:
-      "Déjanos tu nombre y teléfono en menos de un minuto. Sin pagos en línea.",
-    color: "text-blue-400",
-    bg: "bg-blue-500/10 border-blue-500/20",
+      "Toma tu sesión individual desde cualquier lugar con internet, usando tu teléfono o laptop. No necesitas trasladarte.",
   },
   {
     number: "02",
-    title: "Te llamamos",
+    title: "Lees la historia",
     description:
-      "Te contactamos para conocer tu nivel y apartar tu lugar en un grupo de máximo 6 personas.",
-    color: "text-violet-400",
-    bg: "bg-violet-500/10 border-violet-500/20",
+      "Lees en voz alta una historia breve sobre una experiencia cotidiana o relacionada con tus metas. Yo escucho y anoto dónde podemos trabajar la pronunciación.",
   },
   {
     number: "03",
-    title: "Llega al punto de encuentro",
+    title: "Pulimos tu inglés",
     description:
-      "Nos vemos el domingo en Tehuacán. Empezamos en Starbucks; luego rotamos por cafés, mercados y parques.",
-    color: "text-emerald-400",
-    bg: "bg-emerald-500/10 border-emerald-500/20",
+      "Al terminar, repasamos pronunciación y expresiones naturales. Después exploramos vocabulario nuevo, sus raíces latinas y su conexión con palabras que ya conoces en español.",
   },
   {
     number: "04",
-    title: "Empieza a hablar",
+    title: "Comprueba lo que entendiste",
     description:
-      "Conversación 100% en inglés, adaptada a tu nivel. Te vas con más confianza y ganas de volver.",
-    color: "text-amber-400",
-    bg: "bg-amber-500/10 border-amber-500/20",
+      "Conversamos sobre la historia con preguntas de comprensión. Respondes en inglés y usamos tus propias palabras.",
+  },
+  {
+    number: "05",
+    title: "Avanza con cada sesión",
+    description:
+      "Cada lectura conecta con lo que ya aprendiste. Las historias pueden reflejar tu trabajo, tus estudios, viajes y las experiencias que quieres vivir.",
+  },
+  {
+    number: "06",
+    title: "Prueba antes de continuar",
+    description:
+      "Tu primera sesión introductoria dura 30 minutos y es gratis. Puedes conocer el método antes de programar más sesiones. Una por estudiante.",
   },
 ];
 
@@ -46,46 +48,44 @@ export default function HowItWorks() {
             className="mb-4 text-[11px] font-medium tracking-[0.3em] text-blue-400 uppercase"
             style={font}
           >
-            Cómo funciona
+            Un método hecho para hablar con naturalidad
           </p>
           <h2
             className="text-3xl font-bold text-white md:text-4xl"
             style={font}
           >
-            De un mensaje a hablar inglés
+            Lee, comprende y haz tuyo
             <br />
-            en cuatro pasos
+            el inglés que necesitas
           </h2>
           <p
-            className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-white/40"
+            className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-white/50"
             style={font}
           >
-            Sin trámites ni exámenes de admisión. Te registras y nosotros
-            hacemos el resto.
+            Práctica individual para quienes ya estudiaron inglés y quieren
+            convertir ese conocimiento en comprensión, fluidez y una voz más
+            natural.
           </p>
         </div>
-
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((step) => (
-            <div
+            <article
               key={step.number}
-              className={`rounded-xl border p-6 ${step.bg} backdrop-blur-sm transition-transform duration-300 hover:-translate-y-1`}
+              className="rounded-xl border border-white/10 bg-white/[0.02] p-6 transition-transform hover:-translate-y-1"
             >
-              <span
-                className={`font-mono text-[11px] font-bold tracking-widest ${step.color}`}
-              >
+              <span className="font-mono text-[11px] font-bold tracking-widest text-blue-400">
                 {step.number}
               </span>
               <h3
-                className={`mt-3 mb-2 text-sm font-semibold ${step.color}`}
+                className="mt-3 mb-2 text-sm font-semibold text-white"
                 style={font}
               >
                 {step.title}
               </h3>
-              <p className="text-xs leading-relaxed text-white/40" style={font}>
+              <p className="text-xs leading-relaxed text-white/50" style={font}>
                 {step.description}
               </p>
-            </div>
+            </article>
           ))}
         </div>
       </div>

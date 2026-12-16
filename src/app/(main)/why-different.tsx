@@ -1,28 +1,28 @@
-import { MessageCircle, Users, Sparkles } from "lucide-react";
+import { BookOpen, Ear, Sparkles } from "lucide-react";
 
 const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
 
 const cards = [
   {
-    icon: MessageCircle,
+    icon: BookOpen,
     accent: "text-blue-400",
     ring: "bg-blue-500/10 border-blue-500/20",
-    title: "Habla desde el primer día",
-    body: "Las escuelas se enfocan en la gramática. Nosotros nos enfocamos en la confianza y la conversación. Menos teoría, más hablar.",
+    title: "Lee para comprender",
+    body: "Historias cortas sobre experiencias reales te ayudan a entender inglés en contexto y a construir vocabulario paso a paso.",
   },
   {
-    icon: Users,
+    icon: Ear,
     accent: "text-emerald-400",
     ring: "bg-emerald-500/10 border-emerald-500/20",
-    title: "Grupos pequeños",
-    body: "Máximo 6 personas por grupo. Todos tienen tiempo de hablar, en un ambiente relajado donde nadie se siente juzgado.",
+    title: "Pronunciación con atención",
+    body: "Lees cada oración en voz alta. Escucho con cuidado y, al terminar el pasaje, practicamos los sonidos que te ayudarán a sonar más natural.",
   },
   {
     icon: Sparkles,
     accent: "text-violet-300",
     ring: "bg-violet-500/10 border-violet-500/20",
-    title: "Inglés en la vida real",
-    body: "Nos reunimos en cafeterías, mercados, parques y eventos para usar el inglés en situaciones reales — no en un salón de clases.",
+    title: "Historias hechas para ti",
+    body: "Conectamos lecturas generales con tu profesión, tus estudios y tus objetivos de vivir, estudiar o trabajar en Estados Unidos o Canadá.",
   },
 ];
 

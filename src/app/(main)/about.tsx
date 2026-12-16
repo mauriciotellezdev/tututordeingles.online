@@ -9,8 +9,11 @@ const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
 
 const credentials = [
   { icon: "🇺🇸", text: "Instructor estadounidense, inglés nativo" },
-  { icon: "💬", text: "Conversación 100% en inglés, adaptada a tu nivel" },
-  { icon: "🤝", text: "Grupos pequeños y ambiente relajado" },
+  { icon: "📖", text: "Lecturas y vocabulario que avanzan contigo" },
+  {
+    icon: "🎯",
+    text: "Práctica enfocada en tus metas personales y profesionales",
+  },
 ];
 
 export default function AboutTutor() {
@@ -27,7 +30,7 @@ export default function AboutTutor() {
             <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-2xl border border-white/[0.08] bg-[#1a2a50]">
               <Image
                 src="/tutor-avatar.png"
-                alt="Instructor del club de conversación"
+                alt="Instructor de inglés"
                 fill
                 className="object-cover"
               />
@@ -41,31 +44,33 @@ export default function AboutTutor() {
             className="mb-5 text-[11px] font-medium tracking-[0.3em] text-blue-400 uppercase"
             style={font}
           >
-            No somos una escuela
+            Inglés para quienes ya empezaron
           </p>
           <h2
             className="mb-5 text-3xl leading-tight font-bold text-white md:text-4xl"
             style={font}
           >
-            Un grupo donde por fin
+            De estudiar inglés
             <br />
-            <span className="text-blue-400">hablas inglés.</span>
+            <span className="text-blue-400">a usarlo con confianza.</span>
           </h2>
           <p
             className="mb-5 text-sm leading-relaxed text-white/50"
             style={font}
           >
-            Somos un grupo de conversación en inglés que se reúne en persona
-            para practicar el idioma en situaciones reales. Nada de exámenes ni
-            libros de texto: llegas, conversas y te vas con más confianza.
+            Este método es para quienes ya estudiaron inglés en la escuela y
+            sienten que eso no bastó para alcanzar sus metas al hablar. No es un
+            curso para empezar desde cero: partimos del inglés que ya conoces y
+            lo convertimos en comprensión, vocabulario y expresión natural.
           </p>
           <p
             className="mb-8 text-sm leading-relaxed text-white/50"
             style={font}
           >
-            Un instructor estadounidense guía cada reunión y adapta la
-            conversación a tu nivel, para que pierdas el miedo a hablar rodeado
-            de gente que quiere lo mismo que tú.
+            Cada sesión individual usa lecturas breves, correcciones cuidadosas
+            de pronunciación y preguntas de comprensión. Las historias pueden
+            reflejar tu profesión y tus planes de estudiar o trabajar en Estados
+            Unidos o Canadá.
           </p>
 
           <ul className="mb-10 space-y-3">
@@ -87,7 +92,7 @@ export default function AboutTutor() {
               className="flex items-center gap-2 rounded-full bg-blue-500 px-7 py-6 text-sm font-semibold tracking-wide text-white shadow-lg shadow-blue-500/25 transition-all duration-300 hover:scale-[1.02] hover:bg-blue-400"
               style={font}
             >
-              Reserva tu lugar
+              Conoce las sesiones
               <ChevronRight className="size-4" />
             </Button>
           </Link>

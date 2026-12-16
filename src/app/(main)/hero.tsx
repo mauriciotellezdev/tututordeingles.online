@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { Button } from "@/shared/ui/button";
 import { Badge } from "@/shared/ui/badge";
 import Image from "next/image";
@@ -18,54 +17,54 @@ export default function Hero() {
         {/* Left — copy */}
         <div>
           <Badge className="mb-6 rounded-full border border-blue-500/20 bg-blue-500/10 px-4 py-1.5 text-[11px] font-normal tracking-widest text-blue-400 uppercase">
-            Tehuacán · Club de conversación
+            Clases individuales · Por WhatsApp · Desde cualquier lugar
           </Badge>
 
           <h1
             className="mb-6 text-4xl leading-[1.1] font-bold text-white md:text-5xl lg:text-6xl"
             style={font}
           >
-            Habla inglés
+            Convierte tu inglés
             <br />
-            <span className="text-blue-400">de verdad.</span>
+            <span className="text-blue-400">en fluidez natural.</span>
           </h1>
 
           <p
             className="mb-4 max-w-md text-base leading-relaxed text-white/60"
             style={font}
           >
-            ¿Ya estudiaste inglés pero todavía te cuesta hablarlo? El problema
-            no es tu inglés —{" "}
-            <span className="text-white">es que casi no lo usas.</span>
+            ¿Estudiaste inglés, pero todavía no puedes hablar con la naturalidad
+            que necesitas?
           </p>
           <p
             className="mb-8 max-w-md text-sm leading-relaxed text-white/45"
             style={font}
           >
-            Nos reunimos cada domingo en Tehuacán, en grupos pequeños, para
-            practicar conversación real con un instructor estadounidense. Menos
-            teoría. Más conversación.
+            Lee historias breves, mejora tu pronunciación y comprende
+            vocabulario nuevo conectado con tu vida, tus estudios y tus metas.
+            Solo necesitas internet: toma tu clase por WhatsApp desde tu
+            teléfono o laptop.
           </p>
 
           <div className="mb-10 flex flex-wrap gap-3">
-            <Link href="/join">
+            <a href="#muestra">
               <Button
                 size="lg"
                 className="flex items-center gap-2 rounded-full bg-blue-500 px-7 py-6 text-sm font-semibold tracking-wide text-white shadow-lg shadow-blue-500/25 transition-all duration-300 hover:scale-[1.02] hover:bg-blue-400"
                 style={font}
               >
-                Reserva tu lugar
+                Mira cómo funciona
                 <ChevronRight className="size-4" />
               </Button>
-            </Link>
-            <a href="#calendario">
+            </a>
+            <a href="#como-funciona">
               <Button
                 variant="ghost"
                 size="lg"
                 className="rounded-full border border-white/10 px-7 py-6 text-sm font-medium text-white/50 transition-all duration-300 hover:bg-white/5 hover:text-white"
                 style={font}
               >
-                Ver próximas sesiones →
+                Conoce el método →
               </Button>
             </a>
           </div>
@@ -76,8 +75,11 @@ export default function Hero() {
             style={font}
           >
             {[
-              { value: "Máximo 6", label: "Personas por grupo" },
-              { value: "$200", label: "Por sesión" },
+              {
+                value: "30 min gratis",
+                label: "Una sesión introductoria por estudiante",
+              },
+              { value: "Lecturas", label: "Comprensión y fluidez" },
               { value: "🇺🇸", label: "Instructor nativo" },
             ].map((stat) => (
               <div key={stat.label}>
@@ -96,7 +98,7 @@ export default function Hero() {
               <div className="absolute inset-0 flex items-center justify-center">
                 <Image
                   src="/tutor-avatar.png"
-                  alt="Instructor del club de conversación"
+                  alt="Instructor de inglés"
                   fill
                   className="object-cover"
                 />
@@ -106,7 +108,7 @@ export default function Hero() {
                   Instructor estadounidense
                 </p>
                 <p className="mt-0.5 text-xs text-white/40" style={font}>
-                  Conversación 100% en inglés · adaptada a tu nivel
+                  Lectura guiada · vocabulario · comprensión
                 </p>
               </div>
             </div>
