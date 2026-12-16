@@ -8,7 +8,7 @@ import { ChevronRight } from "lucide-react";
 const font = { fontFamily: "'Plus Jakarta Sans', sans-serif" };
 
 const credentials = [
-  { icon: "🇺🇸", text: "Hablante nativo de inglés, de San Diego" },
+  { icon: "🗣️", text: "Hablante nativo de inglés" },
   { icon: "📖", text: "Lecturas y vocabulario que avanzan contigo" },
   {
     icon: "🎯",
