@@ -11,7 +11,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test:unit": "bun test tests/unit",
-    "test:integration": "bun test tests/integration",
+    "test:integration": "bash .githooks/test-integration.sh",
     "test:e2e": "playwright test",
     "test:e2e:staging": "bash .githooks/test-e2e-staging.sh",
     "test:e2e:prod": "bash .githooks/test-e2e-prod.sh",
