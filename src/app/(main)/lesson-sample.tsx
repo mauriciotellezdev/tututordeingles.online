@@ -123,6 +123,11 @@ export default function LessonSample() {
           Las historias pueden adaptarse a tu profesión, tus estudios y tus
           metas: salud, trabajo, viajes y mucho más.
         </p>
+        <div className="mt-7 text-center">
+          <a href="#contacto" className="inline-flex rounded-full bg-emerald-500 px-7 py-4 text-sm font-bold text-white transition hover:bg-emerald-400" style={font}>
+            Prueba el método: solicita tu intro gratis
+          </a>
+        </div>
       </div>
     </section>
   );

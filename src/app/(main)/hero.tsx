@@ -24,9 +24,9 @@ export default function Hero() {
             className="mb-6 text-4xl leading-[1.1] font-bold text-white md:text-5xl lg:text-6xl"
             style={font}
           >
-            Convierte tu inglés
+            Inglés natural.
             <br />
-            <span className="text-blue-400">en fluidez natural.</span>
+            <span className="text-blue-400">Para la vida real.</span>
           </h1>
 
           <p
@@ -40,13 +40,24 @@ export default function Hero() {
             className="mb-8 max-w-md text-sm leading-relaxed text-white/45"
             style={font}
           >
-            Lee historias breves, mejora tu pronunciación y comprende
-            vocabulario nuevo conectado con tu vida, tus estudios y tus metas.
-            Solo necesitas internet: toma tu clase por WhatsApp desde tu
-            teléfono o laptop.
+            Clases individuales para quienes ya estudiaron inglés y quieren
+            comprender mejor, mejorar su pronunciación y hablar con naturalidad.
+            Lee historias breves y aprende vocabulario conectado con tu vida,
+            estudios y metas. En línea por WhatsApp, desde cualquier lugar de
+            México.
           </p>
 
           <div className="mb-10 flex flex-wrap gap-3">
+            <a href="#contacto">
+              <Button
+                size="lg"
+                className="flex items-center gap-2 rounded-full bg-emerald-500 px-7 py-6 text-sm font-semibold tracking-wide text-white shadow-lg shadow-emerald-500/25 transition-all duration-300 hover:scale-[1.02] hover:bg-emerald-400"
+                style={font}
+              >
+                Solicita tu intro gratis por WhatsApp
+                <ChevronRight className="size-4" />
+              </Button>
+            </a>
             <a href="#muestra">
               <Button
                 size="lg"
@@ -79,8 +90,8 @@ export default function Hero() {
                 value: "30 min gratis",
                 label: "Una sesión introductoria por estudiante",
               },
-              { value: "Lecturas", label: "Comprensión y fluidez" },
-              { value: "🇺🇸", label: "Instructor nativo" },
+              { value: "$50 MXN", label: "Sesión individual de 1 hora" },
+              { value: "30 min gratis", label: "Una intro por estudiante" },
             ].map((stat) => (
               <div key={stat.label}>
                 <p className="text-lg font-bold text-white">{stat.value}</p>
