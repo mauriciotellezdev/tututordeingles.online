@@ -1,19 +1,18 @@
 import { BASE_URL, BUSINESS } from "./business";
 
 /**
- * LocalBusiness + Person structured data for local SEO around Tehuacán, Puebla.
- * Drop <LocalBusinessJsonLd /> on any page (homepage, Tehuacán landing).
+ * Tutor and educational service structured data for nationwide online lessons.
  */
 export function LocalBusinessJsonLd() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["LocalBusiness", "EducationalOrganization"],
+        "@type": "EducationalOrganization",
         "@id": `${BASE_URL}/#business`,
         name: BUSINESS.name,
         description:
-          "Clases privadas de inglés 1 a 1 en Tehuacán, Puebla y en línea. Inglés de negocios, conversación y preparación para entrevistas con un tutor nativo estadounidense.",
+          "Clases individuales de inglés por WhatsApp desde cualquier lugar de México, enfocadas en comprensión lectora, pronunciación y expresión natural.",
         url: BASE_URL,
         email: BUSINESS.email,
         telephone: BUSINESS.phone,
@@ -25,17 +24,6 @@ export function LocalBusinessJsonLd() {
           "@type": "Person",
           name: BUSINESS.founder,
           jobTitle: "Tutor de inglés",
-        },
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: BUSINESS.city,
-          addressRegion: BUSINESS.state,
-          addressCountry: BUSINESS.countryCode,
-        },
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: BUSINESS.geo.lat,
-          longitude: BUSINESS.geo.lng,
         },
         areaServed: BUSINESS.areaServed.map((name) => ({
           "@type": "Place",

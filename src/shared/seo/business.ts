@@ -1,5 +1,5 @@
 // Central NAP (Name / Address / Phone) and local-SEO facts for Tu Tutor de
-// Inglés. Used by structured data and page copy so the Tehuacán signals stay
+// Inglés. Used by structured data and page copy for nationwide online lessons.
 // consistent across the site.
 
 export const BASE_URL =
@@ -27,18 +27,17 @@ export const BUSINESS = {
   email: "mauricio@tututordeingles.online",
   phone: PHONE_NUMBER ? `+${PHONE_NUMBER}` : "",
   url: BASE_URL,
-  // In-person conversation club around Tehuacán (cafés, markets, parks).
-  city: "Tehuacán",
-  state: "Puebla",
+  // Online lessons are available throughout Mexico.
+  city: "",
+  state: "",
   stateCode: "PUE",
   country: "México",
   countryCode: "MX",
-  // Approximate city-center coordinates (Tehuacán, Puebla).
-  geo: { lat: 18.4616, lng: -97.4028 },
+  geo: null,
   priceRange: "$$",
   currency: "MXN",
   languages: ["es", "en"],
-  areaServed: ["Tehuacán", "Puebla"],
+  areaServed: ["México"],
 } as const;
 
 export const JOIN_CTA = "Reserva tu lugar";

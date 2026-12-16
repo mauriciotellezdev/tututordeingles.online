@@ -30,28 +30,27 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: {
       default:
-        "Tu Tutor de Inglés — Club de conversación en inglés en Tehuacán",
+        "Tu Tutor de Inglés — Clases individuales en línea por WhatsApp",
       template: "%s | Tu Tutor de Inglés",
     },
     description:
-      "Club de conversación en inglés en Tehuacán, Puebla. Grupos pequeños (máximo 6) que se reúnen cada domingo con un instructor estadounidense para practicar inglés real. Menos teoría, más conversación. Reserva tu lugar.",
+      "Clases individuales de inglés por WhatsApp desde cualquier lugar de México. Mejora tu comprensión lectora, pronunciación y fluidez con historias personalizadas. Primera sesión introductoria de 30 minutos gratis.",
     keywords: [
-      "clases de inglés en Tehuacán",
-      "inglés Tehuacán",
-      "curso de inglés en Tehuacán",
-      "conversación en inglés Tehuacán",
-      "aprender inglés Tehuacán",
-      "grupo de conversación en inglés",
-      "practicar inglés hablando",
+      "clases de inglés en línea",
+      "tutor de inglés por WhatsApp",
+      "comprensión lectora en inglés",
+      "pronunciación de inglés",
+      "clases de inglés individuales México",
+      "inglés para trabajar en Estados Unidos",
     ],
     metadataBase: new URL(BASE),
     alternates: {
       canonical: `${BASE}${pathname}`,
     },
     openGraph: {
-      title: "Tu Tutor de Inglés — Club de conversación en Tehuacán",
+      title: "Tu Tutor de Inglés — Clases individuales por WhatsApp",
       description:
-        "Practica conversación en inglés en grupos pequeños con un instructor estadounidense. Cada domingo en Tehuacán. Menos teoría, más conversación.",
+        "Clases individuales de inglés por WhatsApp desde cualquier lugar de México. Lee, comprende y habla con naturalidad.",
       url: "/",
       siteName: "Tu Tutor de Inglés",
       locale: "es_MX",
@@ -61,15 +60,15 @@ export async function generateMetadata(): Promise<Metadata> {
           url: "/og-image",
           width: 1200,
           height: 630,
-          alt: "Inglés en la Vida Real · Tehuacán",
+          alt: "Clases individuales de inglés en línea por WhatsApp",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Tu Tutor de Inglés — Club de conversación en Tehuacán",
+      title: "Tu Tutor de Inglés — Clases individuales por WhatsApp",
       description:
-        "Practica conversación en inglés en grupos pequeños con un instructor estadounidense. Cada domingo en Tehuacán.",
+        "Clases individuales de inglés por WhatsApp desde cualquier lugar de México.",
       images: ["/og-image"],
     },
     icons: {
