@@ -3,9 +3,8 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import { Manrope } from "next/font/google";
 import { headers } from "next/headers";
 import "../globals.css";
+import "./sales-page.css";
 
-import Header from "./layout/header";
-import Footer from "./layout/footer";
 import { AnalyticsAndConsent } from "@/shared/analytics/analytics-and-consent";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -89,7 +88,6 @@ export default function RootLayout({
       >
         <Header />
         {children}
-        <Footer />
         <AnalyticsAndConsent />
       </body>
     </html>
