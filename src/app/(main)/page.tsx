@@ -37,7 +37,7 @@ export default function LandingPage() {
         </div>
         <div className="sales-hero-art" aria-label="Retrato del tutor junto a una muestra de lectura">
           <div className="sales-art-kicker"><span>Tu tutor · San Diego</span><span>Clases en línea</span></div>
-          <Image src="/tutor-avatar.png" alt="Retrato ilustrado de tu tutor de inglés" fill priority sizes="(max-width: 800px) 100vw, 45vw" className="sales-tutor-portrait" />
+          <Image src="/tutor-avatar-cutout.png" alt="Retrato ilustrado de tu tutor de inglés" fill priority sizes="(max-width: 800px) 100vw, 45vw" className="sales-tutor-portrait" />
           <div className="sales-hero-reading"><span>Una historia breve</span><strong>A different point of view.</strong><small>Leer · comprender · conversar</small></div>
         </div>
       </section>
